@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maelly · Maquiadora em Fortaleza</title>
+<meta name="description" content="Maquiagem e cabelo com a Maelly, no Joaquim Távora, Fortaleza. Pele acetinada, make que dura a noite toda e uma maquiadora que escuta você. Nota 5,0 no Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF3EC;--peach:#F4D3C1;--peach2:#F9E4D8;--coral:#B4472F;--teal:#1E3A3D;--muted:#5E5A57;--line:#EBD6C8;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Outfit,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--teal);background:var(--cream)}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;line-height:1.02;margin:0}
+h1 em,h2 em{color:var(--coral)}
+.wrap{width:min(1100px,100% - 40px);margin:0 auto}
+.tag{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--coral)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 16px Outfit,sans-serif;text-decoration:none;border-radius:999px;padding:15px 26px;border:0;cursor:pointer}
+.btn svg{width:19px;height:19px;flex:none;fill:currentColor}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-coral:hover{background:#9C3B26}
+.btn-ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,243,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font-family:'Instrument Serif',serif;font-size:30px;text-decoration:none;line-height:1}
+.logo span{font-family:Outfit,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-left:6px}
+.bar nav{display:flex;gap:24px;font-size:15px}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{color:var(--coral)}
+.bar .btn{padding:9px 16px;font-size:14px}
+@media(max-width:840px){.bar nav{display:none}.logo span{display:none}}
+/* hero tipográfico */
+.hero{padding:44px 0 64px}
+.hero .wrap{display:grid;gap:30px;align-items:center}
+@media(min-width:880px){.hero .wrap{grid-template-columns:1.25fr .75fr;gap:56px}.hero{padding:70px 0 90px}}
+.hero h1{font-size:clamp(54px,12vw,118px);letter-spacing:-.01em;margin:14px 0 20px}
+.hero p{font-size:18.5px;max-width:520px;color:var(--muted);margin:0 0 28px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:15px;color:var(--muted)}
+.proof b{font-family:'Instrument Serif',serif;font-size:40px;font-weight:400;color:var(--teal);line-height:1}
+.arch{position:relative;justify-self:center;width:min(100%,400px)}
+.arch img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%;border-radius:999px 999px 18px 18px}
+.arch .note{position:absolute;left:-14px;bottom:26px;background:#fff;border-radius:16px;padding:12px 16px;font-size:14.5px;box-shadow:0 12px 30px rgba(30,58,61,.12);max-width:230px;line-height:1.4}
+.arch .note b{color:var(--coral)}
+@media(max-width:879px){.arch{width:min(78%,330px)}.arch img{max-height:46vh}.arch .note{left:-8%}}
+/* faixa */
+.chips{background:var(--teal);color:var(--cream);padding:22px 0;overflow:hidden}
+.chips .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;font-size:15px}
+.chips b{font-family:'Instrument Serif',serif;font-size:24px;font-weight:400;color:var(--peach);margin-right:6px}
+/* conversa */
+.talk{padding:84px 0;background:var(--white)}
+.talk .head{max-width:640px;margin-bottom:40px}
+.talk h2{font-size:clamp(40px,8vw,72px);margin:10px 0 14px}
+.talk .head p{color:var(--muted);margin:0}
+.thread{display:grid;gap:26px;max-width:760px}
+.pair{display:grid;gap:8px}
+.ask,.ans{max-width:88%;padding:14px 18px;border-radius:20px;line-height:1.45}
+.ask{justify-self:start;background:var(--cream);border:1px solid var(--line);border-bottom-left-radius:6px}
+.ask small,.ans small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:3px}
+.ask small{color:var(--muted)}
+.ans{justify-self:end;background:var(--peach);border-bottom-right-radius:6px}
+.ans small{color:#8C3622}
+.ans cite{display:block;font-style:normal;font-size:14px;font-weight:600;margin-top:6px}
+.talk-grid{display:grid;gap:40px;align-items:start}
+@media(min-width:960px){.talk-grid{grid-template-columns:1fr 340px}}
+.talk figure{margin:0}
+.talk figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.talk figcaption{font-size:14.5px;color:var(--muted);margin-top:10px}
+@media(max-width:959px){.talk figure{max-width:420px}}
+/* duração */
+.dura{padding:84px 0;background:var(--peach2)}
+.dura .wrap{display:grid;gap:40px;align-items:center}
+@media(min-width:880px){.dura .wrap{grid-template-columns:1fr 1fr}}
+.big{font-family:'Instrument Serif',serif;font-size:clamp(110px,26vw,220px);line-height:.85;color:var(--coral)}
+.big sup{font-size:.4em;vertical-align:top;position:relative;top:.15em}
+.dura h2{font-size:clamp(36px,6.5vw,56px);margin:16px 0 14px}
+.dura ul{list-style:none;padding:0;margin:20px 0 0}
+.dura li{padding:14px 0;border-top:1px solid #E8C6B4}
+.dura li q{font-style:italic}
+.dura li span{display:block;font-size:14px;font-weight:600;color:#8C3622;margin-top:2px}
+/* estúdio */
+.studio{padding:84px 0;background:var(--cream)}
+.studio .wrap{display:grid;gap:34px;align-items:center}
+@media(min-width:880px){.studio .wrap{grid-template-columns:.85fr 1.15fr;gap:60px}}
+.studio img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%;border-radius:18px;max-height:520px}
+.studio h2{font-size:clamp(36px,6.5vw,56px);margin:10px 0 14px}
+.studio p{color:var(--muted);margin:0 0 14px}
+.serv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
+.serv div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px}
+.serv b{display:block;font-family:'Instrument Serif',serif;font-size:22px;font-weight:400}
+@media(max-width:520px){.serv{grid-template-columns:1fr}}
+/* depoimentos */
+.dep{padding:84px 0;background:var(--teal);color:var(--cream)}
+.dep .tag{color:var(--peach)}
+.dep h2{font-size:clamp(40px,8vw,68px);margin:10px 0 36px;max-width:14ch}
+.dep h2 em{color:var(--peach)}
+.dep-grid{display:grid;gap:18px}
+@media(min-width:720px){.dep-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.dep-grid{grid-template-columns:repeat(3,1fr)}}
+.dep blockquote{margin:0;background:rgba(251,243,236,.07);border:1px solid rgba(244,211,193,.25);border-radius:18px;padding:22px 22px 20px}
+.dep blockquote p{margin:0 0 12px}
+.dep blockquote footer{font-weight:600;color:var(--peach);font-size:15px}
+.dep .stars{color:var(--peach);letter-spacing:2px;font-size:14px;margin-bottom:8px}
+/* consultor */
+#planejar{padding:84px 0;background:var(--white)}
+#planejar .head{max-width:620px;margin:0 auto 34px;text-align:center}
+#planejar h2{font-size:clamp(40px,8vw,66px);margin:10px 0 12px}
+#planejar .head p{color:var(--muted);margin:0}
+/* contato */
+.contato{padding:84px 0 70px;background:var(--peach2)}
+.contato .wrap{display:grid;gap:34px}
+@media(min-width:880px){.contato .wrap{grid-template-columns:1fr 1fr;align-items:center}}
+.contato h2{font-size:clamp(40px,8vw,66px);margin:10px 0 18px}
+.info{margin:0 0 26px;padding:0;list-style:none}
+.info li{padding:10px 0;border-bottom:1px solid #E8C6B4}
+.info small{display:block;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8C3622}
+.contato .acts{display:flex;gap:12px;flex-wrap:wrap}
+.map{border:0;width:100%;height:340px;border-radius:18px}
+footer.site{background:var(--teal);color:#D6DFDD;text-align:center;font-size:14px;padding:30px 0 92px}
+footer.site .demo{opacity:.8;margin-top:8px;font-size:13.5px}
+footer.site .sig{margin-top:12px;color:var(--cream)}
+footer.site .sig a{color:var(--peach);font-weight:600}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.fab svg{width:30px;height:30px;fill:#fff}
+@media(max-width:600px){.fab{width:52px;height:52px;right:14px;bottom:14px}.fab svg{width:26px;height:26px}}
+section{scroll-margin-top:62px}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="wrap">
+    <a class="logo" href="#">Maelly<span>maquiadora</span></a>
+    <nav><a href="#conversa">Como ela trabalha</a><a href="#duracao">Duração</a><a href="#estudio">Estúdio</a><a href="#clientes">Clientes</a><a href="#planejar">Orçamento</a></nav>
+    <a class="btn btn-coral" href="https://wa.me/5585984107878?text=Oi%2C%20Maelly!%20Vi%20seu%20site%20e%20quero%20agendar%20uma%20produ%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Maquiagem e cabelo · Fortaleza</span>
+      <h1>Do jeitinho que <em>você pediu</em>.</h1>
+      <p>A Maelly escuta o que você quer antes de pegar o pincel. Pele acetinada, olhos bem feitos e uma make que aguenta a festa inteira, no estúdio do Joaquim Távora.</p>
+      <div class="acts">
+        <a class="btn btn-coral" href="https://wa.me/5585984107878?text=Oi%2C%20Maelly!%20Vi%20seu%20site%20e%20quero%20agendar%20uma%20produ%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Agendar minha make</a>
+        <a class="btn btn-ghost" href="#planejar">Contar o que eu quero</a>
+      </div>
+      <div class="proof"><b>5,0</b><span>no Google, em 112 avaliações.<br>“Simpática” aparece em 14 delas.</span></div>
+    </div>
+    <div class="arch">
+      <img src="img/foto1.jpg" alt="Noiva com véu e tiara, pele luminosa e batom rosado, maquiada pela Maelly" fetchpriority="high">
+      <div class="note"><b>“Foi exatamente como eu pedi.”</b><br>Ana Júlia</div>
+    </div>
+  </div>
+</section>
+
+<div class="chips">
+  <div class="wrap">
+    <span><b>14</b>avaliações dizem “simpática”</span>
+    <span><b>7</b>falam da durabilidade</span>
+    <span><b>7</b>elogiam os olhos</span>
+    <span><b>2</b>já avisam: “e voltarei”</span>
+  </div>
+</div>
+
+<section class="talk" id="conversa">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag">Como a Maelly trabalha</span>
+      <h2>Você fala. <em>Ela escuta.</em></h2>
+      <p>“Sabe ouvir o que a cliente deseja, respeita suas preferências.” Foi assim que a Manuelle descreveu. Veja o que outras clientes pediram e o que contaram depois:</p>
+    </div>
+    <div class="talk-grid">
+      <div class="thread">
+        <div class="pair">
+          <div class="ask"><small>O pedido</small>Uma maquiagem natural.</div>
+          <div class="ans"><small>Depois</small>“Fiz uma solicitação de maquiagem natural e ficou realmente lindo.”<cite>Charliane</cite></div>
+        </div>
+        <div class="pair">
+          <div class="ask"><small>O pedido</small>Pele bonita, que dure.</div>
+          <div class="ans"><small>Depois</small>“Foi exatamente como eu pedi, a pele perfeita, acetinada, duração excelente!!”<cite>Ana Júlia</cite></div>
+        </div>
+        <div class="pair">
+          <div class="ask"><small>O pedido</small>Make e cabelo, com os meus cachos.</div>
+          <div class="ans"><small>Depois</small>“Me surpreendeu muito achar uma profissional que realmente sabe lidar com cachos.”<cite>Mikelle</cite></div>
+        </div>
+        <div class="pair">
+          <div class="ask"><small>O pedido</small>Algo leve e elegante.</div>
+          <div class="ans"><small>Depois</small>“Ela teve todo o cuidado para realçar minha beleza de forma leve e elegante.”<cite>Isabella</cite></div>
+        </div>
+      </div>
+      <figure>
+        <img src="img/foto2.jpg" alt="Cliente com pele acetinada, olhos esfumados e cabelo liso longo, no estúdio da Maelly" loading="lazy">
+        <figcaption>Pele acetinada e olhos marcados, no estúdio.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="dura" id="duracao">
+  <div class="wrap">
+    <div>
+      <div class="big">12h<sup>+</sup></div>
+      <p style="margin:10px 0 0;color:var(--muted)">“A maquiagem e o penteado duraram mais de 12h.” Jessica</p>
+    </div>
+    <div>
+      <span class="tag">Duração</span>
+      <h2>Chorar, dançar, dormir. <em>A make fica.</em></h2>
+      <ul>
+        <li><q>Chorei, dormi e ela não saiu de jeito nenhum hahaha</q><span>Letícia</span></li>
+        <li><q>Fiz a maquiagem pela manhã (12:00) e ela permaneceu intacta durante toda a noite.</q><span>Laura</span></li>
+        <li><q>Tudo ficou lindo e durou a noite todinha.</q><span>Dayane</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="studio" id="estudio">
+  <div class="wrap">
+    <img src="img/foto3.jpg" alt="Bancada de trabalho da Maelly com pincéis e produtos de maquiagem perto da janela" loading="lazy">
+    <div>
+      <span class="tag">O estúdio</span>
+      <h2>Produtos bons na sua pele, <em>sem pressa</em>.</h2>
+      <p>O estúdio fica na Av. Barão de Studart, no Joaquim Távora. As clientes falam de um atendimento paciente e acolhedor, do primeiro contato até o fim da produção.</p>
+      <p>“Usou os melhores produtos na minha pele.” Jessica</p>
+      <div class="serv">
+        <div><b>Maquiagem</b>do natural ao marcado</div>
+        <div><b>Cabelo</b>penteados e cachos</div>
+        <div><b>Noivas</b>e eventos especiais</div>
+        <div><b>Mãe e filha</b>produção juntas</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dep" id="clientes">
+  <div class="wrap">
+    <span class="tag">Avaliações reais do Google</span>
+    <h2>“Fui, gostei e <em>voltarei</em>.”</h2>
+    <div class="dep-grid">
+      <blockquote><div class="stars">★★★★★</div><p>“Sabe ouvir o que a cliente deseja, respeita suas preferências e faz um trabalho lindo. Além de talentosa, é super simpática. Fui, gostei e voltarei outras vezes!”</p><footer>Manuelle</footer></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“Sem palavras para o trabalho e atendimento da Maelly. Uma profissional competente e um ser humano excepcional. Eu e minha princesa ficamos lindas.”</p><footer>Brenda</footer></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“Ela é incrível, muito atenciosa, sabe ouvir e acolher nossas sugestões. Primeiro contato com ela e com certeza voltarei outras vezes.”</p><footer>Tamara</footer></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“A maquiagem e o cabelo ficaram impecáveis, com excelente durabilidade e acabamento perfeito… cuida de cada detalhe com muito carinho.”</p><footer>Andrezza</footer></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“Tem um atendimento excelente do início ao fim, é paciente, é gentil, uma pessoa do bem e uma profissional excelente.”</p><footer>Jessica</footer></blockquote>
+      <blockquote><div class="stars">★★★★★</div><p>“Do atendimento até o final de todo o procedimento, tudo impecável, sem dúvidas irei fazer muitas outras produções com ela.”</p><footer>Valesca</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="planejar">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag">Antes de chamar</span>
+      <h2>Conte o que <em>você imagina</em></h2>
+      <p>Seis toques e o seu pedido chega organizado no WhatsApp da Maelly: ocasião, data, quantas pessoas, estilo de make e cabelo.</p>
+    </div>
+    <div id="planner"></div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div>
+      <span class="tag">Agendamento</span>
+      <h2>Vamos marcar <em>a sua</em>?</h2>
+      <ul class="info">
+        <li><small>WhatsApp</small>(85) 98410-7878</li>
+        <li><small>Estúdio</small>Av. Barão de Studart, 2360 · Joaquim Távora, Fortaleza - CE</li>
+        <li><small>Instagram</small><a href="https://www.instagram.com/maellybeauty/" target="_blank" rel="noopener">@maellybeauty</a></li>
+      </ul>
+      <div class="acts">
+        <a class="btn btn-coral" href="https://wa.me/5585984107878?text=Oi%2C%20Maelly!%20Vi%20seu%20site%20e%20quero%20agendar%20uma%20produ%C3%A7%C3%A3o." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/maellybeauty/" target="_blank" rel="noopener">Ver o Instagram</a>
+      </div>
+    </div>
+    <iframe class="map" title="Mapa do estúdio da Maelly" loading="lazy" src="https://maps.google.com/maps?q=Av.%20Bar%C3%A3o%20de%20Studart%2C%202360%20-%20Joaquim%20T%C3%A1vora%2C%20Fortaleza%20-%20CE%2C%2060120-002&z=16&output=embed"></iframe>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    Maelly · Maquiadora em Fortaleza - CE
+    <div class="demo">Prévia demonstrativa criada por Feito por Camila. Fotos e avaliações públicas do Google, usadas apenas para esta proposta. Não é o site oficial da empresa.</div>
+    <div class="sig">Site criado por <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">Feito por Camila</a> · conheça meu trabalho: <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">mktcamila.github.io/feito-por-camila</a></div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5585984107878?text=Oi%2C%20Maelly!%20Vi%20seu%20site%20e%20quero%20agendar%20uma%20produ%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar com a Maelly no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script src="../assets/planner.js"></script>
+<script>Planner.mount('#planner',{empresa:'Maelly',whatsapp:'5585984107878',saudacao:'Oi, Maelly!',intro:'Contei pelo seu site o que eu imagino:',cta:'Mandar para a Maelly no WhatsApp',tituloResultado:'Seu pedido já está organizado',fecho:'Você tem horário? Pode me passar os valores?',
+theme:{accent:'#B4472F',ink:'#1E3A3D',bg:'#FBF3EC',card:'#fff',line:'#EBD6C8',muted:'#5E5A57',onAccent:'#fff',fontH:"'Instrument Serif',Georgia,serif"},
+marcos:[{m:2,t:'Reservar o horário com a Maelly'},{m:1,t:'Mandar fotos de referência, do vestido e do cabelo'}],
+recomendar:function(r,m){var t='',e=r.estilo||'',c=r.cabelo||'';
+if(e.indexOf('Natural')>-1)t='Para uma make natural, mande uma foto sua sem maquiagem e uma referência do que você gosta.';
+else if(e.indexOf('Glam')>-1)t='Para uma make mais marcada, mande referências de olhos: as clientes elogiam muito esse ponto.';
+else t='Mande uma ou duas fotos de referência e a cor da roupa: a Maelly ajusta a ideia ao seu rosto.';
+if(c.indexOf('cachos')>-1)t+=' Cachos: conte como você costuma usar o cabelo no dia a dia.';
+if(m===null)t+=' Ainda sem data? Pode chamar para conhecer valores.';
+else if(m>=0&&m<1)t+=' A data está próxima: chame hoje para garantir o horário.';
+return t;},
+steps:[{id:'ocasiao',q:'Para qual ocasião?',type:'choice',options:['Noiva','Madrinha ou convidada','Debutante (15 anos)','Formatura','Festa ou evento','Ensaio fotográfico'],resumo:'Ocasião'},
+{id:'data',q:'Qual é a data?',type:'date',noDate:'Ainda sem data',resumo:'Data'},
+{id:'pessoas',q:'Quantas pessoas vão se arrumar?',hint:'Vai com a mãe, a filha ou as amigas? Conte todo mundo.',type:'choice',options:['Só eu','2 pessoas','3 ou 4 pessoas','5 ou mais'],resumo:'Pessoas'},
+{id:'estilo',q:'Como você imagina a sua make?',type:'choice',options:['Natural e leve','Pele acetinada e olhos suaves','Glam, olho marcado','Quero a sugestão da Maelly'],resumo:'Estilo de make'},
+{id:'cabelo',q:'E o cabelo?',type:'choice',options:['Penteado','Escova ou ondas','Finalizar meus cachos','Só a maquiagem'],resumo:'Cabelo'},
+{id:'horario',q:'O evento é em qual período?',hint:'Ajuda a Maelly a sugerir o horário da produção.',type:'choice',options:['Manhã','Tarde','Noite','Ainda não sei'],resumo:'Período do evento'}]});</script>
+<script src="../assets/rastreio.js" defer></script>
+</body>
+</html>

@@ -42,7 +42,7 @@ h1,h2,h3{font-family:'Hedvig Letters Serif',Georgia,serif;font-weight:400;line-h
 .hero .sub{font-size:18px;color:var(--muted);max-width:460px;margin:18px 0 24px}
 .hero .acts{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
 .hero .pic{position:relative}
-.hero .pic img{width:100%;height:clamp(320px,46vh,440px);object-fit:cover;object-position:50% 20%;border-radius:4px}
+.hero .pic img{width:100%;height:clamp(320px,46vh,440px);object-fit:cover;object-position:50% 62%;border-radius:4px}
 .hero .note{position:absolute;right:12px;bottom:-18px;background:var(--esp);color:var(--cream);padding:14px 18px;border-radius:4px;font-size:14px;line-height:1.35;max-width:220px}
 .hero .note b{font-family:'Hedvig Letters Serif',serif;font-size:30px;font-weight:400;display:block;color:#F3C2A8}
 
@@ -68,9 +68,7 @@ section{padding:70px 0}
 .item q{grid-column:2;display:block;margin-top:10px;font-style:italic;color:var(--esp);font-size:16px}
 .item q:before,.item q:after{content:none}
 .item q small{font-style:normal;color:var(--muted);font-size:13.5px}
-.occ{display:grid;gap:30px}
-.occ .side img{width:100%;height:440px;object-fit:cover;object-position:50% 25%;border-radius:4px}
-.occ .side figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.occ{display:grid;gap:30px;max-width:900px}
 
 /* citação */
 .quote{background:var(--terra);color:#FFF1E8;padding:70px 0}
@@ -79,14 +77,13 @@ section{padding:70px 0}
 
 /* ateliê */
 .atelie .grid{display:grid;gap:18px}
-.atelie .ph1 img{width:100%;height:360px;object-fit:cover;border-radius:4px}
-.atelie .ph2 img{width:100%;height:360px;object-fit:cover;object-position:50% 40%;border-radius:4px}
 .atelie .txt{background:var(--peach2);padding:28px 24px;border-radius:4px}
+.atelie .inf{border:1px solid var(--line);padding:28px 24px;border-radius:4px}
+.atelie .inf h3{font-size:24px;margin:0 0 14px}
 .atelie .txt p{margin:0 0 14px}
 .atelie ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:15.5px}
 .atelie li{padding-left:22px;position:relative}
 .atelie li:before{content:"";position:absolute;left:0;top:10px;width:10px;height:2px;background:var(--terra)}
-.cap{font-size:14px;color:var(--muted);margin-top:8px}
 
 /* depoimentos */
 .revs{background:var(--peach2)}
@@ -128,12 +125,8 @@ footer .demo{font-size:13px;margin-top:8px}
   .hero .pic img{height:600px}
   .hero .note{left:-40px;right:auto;bottom:40px}
   section{padding:100px 0}
-  .occ{grid-template-columns:1.3fr 1fr;gap:60px;align-items:start}
-  .occ .side{position:sticky;top:90px}
-  .occ .side img{height:620px}
   .item{grid-template-columns:70px 1fr}
-  .atelie .grid{grid-template-columns:1fr 1fr 1fr;align-items:stretch}
-  .atelie .ph1 img,.atelie .ph2 img{height:460px}
+  .atelie .grid{grid-template-columns:1.4fr 1fr;align-items:stretch;gap:24px}
   .cols{columns:3}
   .plan .grid{grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
   .visit .grid{grid-template-columns:1fr 1fr 1fr;align-items:center}
@@ -170,7 +163,7 @@ footer .demo{font-size:13px;margin-top:8px}
       </div>
     </div>
     <div class="pic">
-      <img src="img/foto1.jpg" alt="Cliente com maquiagem marcante nos olhos e ondas longas loiras, feita no ateliê">
+      <img src="img/foto3.jpg" alt="Interior do ateliê Sther Makeup, com poltronas rosé, quadros e flores" fetchpriority="high">
       <div class="note"><b>4,9 ★</b>149 avaliações no Google · a equipe é citada em 22</div>
     </div>
   </div>
@@ -205,10 +198,6 @@ footer .demo{font-size:13px;margin-top:8px}
           <q>“Lembram que cacheadas existem, arrumaram muito bem meu cabelo.” <small>· Alice</small></q></div>
       </div>
     </div>
-    <figure class="side" style="margin:0">
-      <img src="img/foto2.jpg" alt="Cliente de cabelo cacheado volumoso, com maquiagem de pele iluminada e boca nude" loading="lazy">
-      <figcaption>Cachos definidos e make de pele iluminada.</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -226,18 +215,20 @@ footer .demo{font-size:13px;margin-top:8px}
       <h2>Um espaço para você se arrumar com calma.</h2>
     </div>
     <div class="grid">
-      <figure class="ph1" style="margin:0"><img src="img/foto3.jpg" alt="Interior do ateliê com poltronas rosé, quadros e flores" loading="lazy"><figcaption class="cap">Poltronas, flores e luz: o ambiente é citado em 8 avaliações.</figcaption></figure>
       <div class="txt">
         <p>A Sther faz a maquiagem e trabalha com uma equipe para cabelo e penteado. As clientes falam de mão leve, de make feita do jeito que pediram e de um atendimento que deixa à vontade.</p>
         <p style="font-family:'Hedvig Letters Serif',serif;font-size:21px;line-height:1.3;color:var(--terra)">“Mão super levinha, maquia de forma excelente, fez exatamente a maquiagem que pedi.”</p>
         <p style="font-size:14px;color:var(--muted);margin-top:-6px">Graziele</p>
+      </div>
+      <div class="inf">
+        <h3>Poltronas, flores e luz.</h3>
+        <p style="margin:0 0 16px;color:var(--muted)">O ambiente do ateliê é citado em 8 avaliações.</p>
         <ul>
           <li>Entrada, assento e estacionamento com acessibilidade</li>
           <li>Wi-Fi e banheiro</li>
           <li>Hora marcada; cartão e pagamento por aproximação</li>
         </ul>
       </div>
-      <figure class="ph2" style="margin:0"><img src="img/foto4.jpg" alt="Bancada de maquiagem com os produtos separados para uma produção, diante de uma janela" loading="lazy"><figcaption class="cap">Produtos separados e bancada pronta para a produção.</figcaption></figure>
     </div>
   </div>
 </section>

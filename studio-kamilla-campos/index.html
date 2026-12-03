@@ -50,13 +50,12 @@ header.top.solid{background:rgba(27,33,69,.97);box-shadow:0 4px 20px rgba(0,0,0,
 .stars{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:14.5px;color:#D9D9EA}
 .stars b{color:#fff;font-size:22px;font-family:'Ibarra Real Nova',serif}
 .stars .st{color:var(--gold);letter-spacing:2px;font-size:15px}
-.arches{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:10px;align-items:end;margin-top:4px}
+.arches{display:grid;grid-template-columns:1fr 1.15fr;gap:10px;align-items:end;margin-top:4px}
 .arches figure{margin:0;border-radius:999px 999px 0 0;overflow:hidden;border:2px solid rgba(217,184,114,.55);border-bottom:0}
 .arches figure img{width:100%;height:100%;object-fit:cover}
-.arches .a1,.arches .a3{height:200px}
-.arches .a2{height:260px}
+.arches .a1{height:230px}
+.arches .a2{height:280px}
 .arches .a1 img{object-position:50% 20%}
-.arches .a3 img{object-position:50% 40%}
 .arches .a2 img{object-position:50% 22%}
 
 /* faixa de números */
@@ -100,10 +99,10 @@ section{padding:72px 0}
 /* durabilidade */
 .dur{background:var(--blush)}
 .dur .grid{display:grid;gap:30px;align-items:center}
+.dur .grid>div{max-width:860px}
 .dur .big{font-family:'Ibarra Real Nova',serif;font-size:clamp(30px,7vw,52px);line-height:1.12}
 .dur .big em{color:var(--goldD)}
 .dur .who{margin-top:14px;color:var(--muted);font-size:14.5px}
-.dur img{border-radius:24px;height:420px;width:100%;object-fit:cover;filter:grayscale(1)}
 
 /* depoimentos */
 .revs{background:#fff}
@@ -147,14 +146,12 @@ footer a{color:#fff}
   .hero{padding-top:120px}
   .hero .wrap{grid-template-columns:1.05fr 1fr;align-items:end}
   .hero .txt{padding-bottom:70px}
-  .arches .a1,.arches .a3{height:340px}
-  .arches .a2{height:440px}
+  .arches .a1{height:380px}
+  .arches .a2{height:460px}
   section{padding:100px 0}
   .occ{grid-template-columns:repeat(3,1fr)}
   .team .grid{grid-template-columns:1fr 1.1fr;gap:60px}
   .team .photo img{height:560px}
-  .dur .grid{grid-template-columns:1.2fr 1fr;gap:60px}
-  .dur img{height:520px}
   .rail{grid-auto-columns:calc((100% - 28px)/3)}
   .local .grid{grid-template-columns:1fr 1.4fr}
   .local iframe{height:100%;min-height:340px}
@@ -193,7 +190,6 @@ footer a{color:#fff}
     <div class="arches" aria-hidden="false">
       <figure class="a1"><img src="img/foto2.jpg" alt="Debutante de vestido dourado e coroa, com maquiagem e cabelo cacheado do studio"></figure>
       <figure class="a2"><img src="img/foto3.jpg" alt="Debutante de vestido azul-marinho com coroa e ondas longas"></figure>
-      <figure class="a3"><img src="img/foto5.jpg" alt="Penteado rabo de cavalo com trança e ondas loiras"></figure>
     </div>
   </div>
 </section>
@@ -274,7 +270,6 @@ footer a{color:#fff}
       <p class="who">Val, noiva. E a Jéssica, que casou de manhã cedinho, conta que o cabelo e a maquiagem duraram o dia todo.</p>
       <a class="btn btn-navy" style="margin-top:18px" href="https://wa.me/5585998300184?text=Ol%C3%A1%2C%20Kamilla!%20Vou%20casar%20e%20quero%20saber%20sobre%20o%20dia%20de%20noiva%20no%20studio." target="_blank" rel="noopener">Quero meu dia de noiva</a>
     </div>
-    <img src="img/foto4.jpg" alt="Profissional do studio maquiando uma noiva" loading="lazy" style="object-position:50% 30%">
   </div>
 </section>
 

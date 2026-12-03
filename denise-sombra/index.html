@@ -49,9 +49,9 @@ header .btn{padding:10px 16px;font-size:15px}
 /* quem fotografa */
 .quem{background:var(--ameixa);color:#F4E8EF;padding:96px 0}
 .quem .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
-.quem figure{position:relative}
-.quem figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:200px 200px 24px 24px}
-.quem figcaption{position:absolute;right:-14px;bottom:24px;background:var(--girassol);color:var(--ameixa2);font:400 30px/1 Yellowtail,cursive;padding:10px 18px;transform:rotate(-4deg)}
+.quem .assin{aspect-ratio:4/5;border:1.5px solid #6A3F66;border-radius:200px 200px 24px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:40px 24px;background:radial-gradient(circle at 50% 38%,rgba(245,185,53,.16),transparent 62%)}
+.quem .assin span{font:400 clamp(64px,8vw,96px)/1 Yellowtail,cursive;color:var(--girassol);transform:rotate(-4deg)}
+.quem .assin small{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#DCC9D6}
 .quem .kick{color:var(--girassol)}
 .quem h2{font-size:clamp(34px,4.4vw,56px);color:#fff;margin:12px 0 18px}
 .quem p{color:#DCC9D6;font-size:18px}
@@ -114,7 +114,7 @@ footer a{color:var(--girassol);font-weight:700}
   nav{display:none}
   .hero .wrap,.quem .wrap,.cont .wrap{grid-template-columns:1fr}
   .polas{height:440px;max-width:520px;width:100%;margin:0 auto}
-  .quem figure{max-width:420px}
+  .quem .assin{max-width:420px;width:100%;aspect-ratio:auto;padding:56px 24px 48px}
   .dep-g{grid-template-columns:1fr 1fr}
   .pac .wrap{grid-template-columns:1fr;gap:10px}
 }
@@ -168,7 +168,7 @@ footer a{color:var(--girassol);font-weight:700}
 </div></section>
 
 <section class="quem" id="denise"><div class="wrap">
-  <figure><img src="img/foto5.jpg" alt="Fotógrafa sorrindo atrás da câmera com flash" loading="lazy"><figcaption>por trás da lente</figcaption></figure>
+  <div class="assin" aria-hidden="true"><span>Denise</span><small>gestante · mêsversário · aniversário</small></div>
   <div>
     <div class="kick">Quem fotografa</div>
     <h2>Uma fotógrafa que acompanha a família</h2>

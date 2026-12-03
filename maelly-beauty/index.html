@@ -87,7 +87,10 @@ h1 em,h2 em{color:var(--coral)}
 .studio{padding:84px 0;background:var(--cream)}
 .studio .wrap{display:grid;gap:34px;align-items:center}
 @media(min-width:880px){.studio .wrap{grid-template-columns:.85fr 1.15fr;gap:60px}}
-.studio img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%;border-radius:18px;max-height:520px}
+.studio .qc{margin:0;background:var(--peach);border-radius:18px;padding:48px 36px 40px;position:relative}
+.studio .qc:before{content:"“";position:absolute;left:28px;top:-6px;font-family:'Instrument Serif',serif;font-size:120px;line-height:1;color:var(--coral);opacity:.35}
+.studio .qc blockquote{margin:0;font-family:'Instrument Serif',serif;font-size:clamp(34px,5vw,50px);line-height:1.1;color:var(--teal)}
+.studio .qc figcaption{margin-top:20px;font-size:15px;font-weight:600;color:#8C3622}
 .studio h2{font-size:clamp(36px,6.5vw,56px);margin:10px 0 14px}
 .studio p{color:var(--muted);margin:0 0 14px}
 .serv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
@@ -222,12 +225,11 @@ section{scroll-margin-top:62px}
 
 <section class="studio" id="estudio">
   <div class="wrap">
-    <img src="img/foto3.jpg" alt="Bancada de trabalho da Maelly com pincéis e produtos de maquiagem perto da janela" loading="lazy">
+    <figure class="qc"><blockquote>Usou os melhores produtos na minha pele.</blockquote><figcaption>Jessica, cliente do estúdio</figcaption></figure>
     <div>
       <span class="tag">O estúdio</span>
       <h2>Produtos bons na sua pele, <em>sem pressa</em>.</h2>
       <p>O estúdio fica na Av. Barão de Studart, no Joaquim Távora. As clientes falam de um atendimento paciente e acolhedor, do primeiro contato até o fim da produção.</p>
-      <p>“Usou os melhores produtos na minha pele.” Jessica</p>
       <div class="serv">
         <div><b>Maquiagem</b>do natural ao marcado</div>
         <div><b>Cabelo</b>penteados e cachos</div>

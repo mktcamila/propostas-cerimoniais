@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Choko Brownie · Doces, bolos e sobremesas na Sapiranga, Fortaleza</title>
+<meta name="description" content="Loja de doces, bolos e sobremesas na Sapiranga, Fortaleza. Pistache, cheesecake, tortas e café. Nota 4,8 com 205 avaliações no Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antic+Didone&family=Geologica:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#15110E;--noite2:#1F1915;--ouro:#D2AE66;--ouro-esc:#B89048;--pistache:#B5CF8E;--creme:#F3EADB;--cinza:#B9AD9C;--linha:#3A302A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Geologica',system-ui,sans-serif;background:var(--noite);color:var(--creme);font-size:16.5px;line-height:1.65}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:'Antic Didone',Didot,serif;font-weight:400;line-height:1.08}
+.wrap{width:min(1180px,100% - 40px);margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;font-size:15.5px;text-decoration:none;padding:15px 26px;border-radius:2px;background:var(--ouro);color:#1A140F;border:1px solid var(--ouro);letter-spacing:.02em;transition:.2s}
+.btn:hover{background:#E2C182}
+.btn.linha{background:transparent;color:var(--creme);border-color:rgba(243,234,219,.55)}
+.btn.linha:hover{border-color:var(--ouro);color:var(--ouro)}
+.btn svg{width:19px;height:19px;flex:none}
+.cap{font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--ouro)}
+/* topo */
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .25s,border-color .25s;border-bottom:1px solid transparent;background:linear-gradient(rgba(21,17,14,.85),rgba(21,17,14,.55))}
+header.solido{background:rgba(21,17,14,.97);border-color:var(--linha)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{font-family:'Antic Didone',serif;font-size:22px;letter-spacing:.14em;text-decoration:none;color:var(--ouro);white-space:nowrap}
+nav{display:flex;gap:28px;font-size:14px;letter-spacing:.06em}
+nav a{text-decoration:none;color:var(--creme);opacity:.85}
+nav a:hover{color:var(--ouro);opacity:1}
+.bar .btn{padding:9px 16px;font-size:14px}
+@media(max-width:860px){nav{display:none}}
+@media(max-width:400px){.logo{font-size:18px;letter-spacing:.1em}.bar .btn span{display:none}.bar .btn{padding:9px 11px}}
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,17,14,.55) 0%,rgba(21,17,14,.25) 35%,rgba(21,17,14,.92) 78%,var(--noite) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:120px 0 56px}
+.hero h1{font-size:clamp(40px,9vw,84px);margin:16px 0 18px;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--ouro)}
+.hero p{font-size:18px;max-width:560px;color:#E7DCCB}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.nota{display:flex;align-items:center;gap:14px;margin-top:30px;font-size:14px;color:var(--cinza)}
+.nota b{font-family:'Antic Didone',serif;font-size:34px;font-weight:400;color:var(--creme);line-height:1}
+.nota i{color:var(--ouro);font-style:normal;letter-spacing:2px}
+@media(max-width:600px){.hero{min-height:auto}.hero .wrap{padding:300px 0 44px}.hero img{height:62%;object-position:62% center}.hero:after{background:linear-gradient(180deg,rgba(21,17,14,.4) 0%,rgba(21,17,14,.2) 30%,var(--noite) 60%)}}
+@media(min-width:900px){.hero:after{background:linear-gradient(90deg,rgba(21,17,14,.94) 0%,rgba(21,17,14,.78) 42%,rgba(21,17,14,.2) 100%)}.hero h1{max-width:640px;font-size:70px}}
+/* cardápio citado */
+section{padding:84px 0}
+h2{font-size:clamp(34px,6.4vw,58px);margin:12px 0 16px}
+.lead{color:var(--cinza);max-width:600px}
+.menu{margin-top:40px;border-top:1px solid var(--linha)}
+.item{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:22px 0;border-bottom:1px solid var(--linha);align-items:baseline}
+.item h3{font-size:clamp(26px,4.4vw,36px)}
+.item .n{font-size:13px;color:var(--pistache);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.item p{grid-column:1/-1;color:var(--cinza);font-size:15.5px;max-width:720px}
+.item.pist h3{color:var(--pistache)}
+@media(max-width:520px){.item{grid-template-columns:1fr}.item .n{order:-1}}
+/* conselho */
+.conselho{background:var(--creme);color:#2A211B}
+.conselho .wrap{display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+.conselho .cap{color:#7A5A22}
+.conselho blockquote{font-family:'Antic Didone',serif;font-size:clamp(24px,4vw,36px);line-height:1.3}
+.conselho blockquote cite{display:block;font-family:'Geologica',sans-serif;font-size:14px;font-style:normal;color:#6B5E52;margin-top:16px}
+.conselho .lado{background:#fff;border:1px solid #E5D8C2;padding:28px}
+.conselho .lado p{color:#4A3F37;margin-bottom:18px}
+.conselho .btn{background:#2A211B;color:var(--creme);border-color:#2A211B}
+.conselho .btn:hover{background:#000}
+@media(min-width:900px){.conselho .wrap{grid-template-columns:1.4fr 1fr;gap:60px}}
+/* loja */
+.loja .grade{display:grid;grid-template-columns:1fr;gap:14px;margin-top:38px}
+.loja figure{position:relative;overflow:hidden;background:var(--noite2)}
+.loja figure img{width:100%;height:100%;object-fit:cover}
+.loja figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;font-size:13px;letter-spacing:.06em;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.loja .a{aspect-ratio:7/6}.loja .b,.loja .c{aspect-ratio:4/5}
+.fatos{display:grid;grid-template-columns:1fr;gap:12px;margin-top:30px}
+.fatos div{border:1px solid var(--linha);padding:18px 20px}
+.fatos b{display:block;font-weight:500;color:var(--ouro);margin-bottom:2px}
+.fatos span{color:var(--cinza);font-size:15px}
+@media(min-width:700px){.loja .grade{grid-template-columns:1.5fr 1fr 1fr}.loja .a{aspect-ratio:auto;min-height:420px}.fatos{grid-template-columns:repeat(3,1fr)}}
+/* depoimentos */
+.vozes{background:var(--noite2)}
+.cards{display:grid;grid-template-columns:1fr;gap:16px;margin-top:38px}
+.card{border-top:2px solid var(--ouro);padding:22px 0 0}
+.card p{font-size:16.5px;color:#E9DFCF}
+.card footer{margin-top:14px;font-size:13.5px;color:var(--cinza);letter-spacing:.04em}
+.card footer b{color:var(--ouro);font-weight:500}
+@media(min-width:760px){.cards{grid-template-columns:repeat(2,1fr);gap:34px 40px}}
+@media(min-width:1060px){.cards{grid-template-columns:repeat(3,1fr)}}
+/* planner */
+.planejar .cab{max-width:640px;margin-bottom:34px}
+/* contato */
+.contato .wrap{display:grid;grid-template-columns:1fr;gap:30px}
+.dados{margin:22px 0 28px;display:grid;gap:12px;color:#E7DCCB}
+.dados b{display:block;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro);font-weight:500}
+.mapa{min-height:300px;border:1px solid var(--linha)}
+.mapa iframe{width:100%;height:100%;min-height:300px;border:0;display:block;filter:grayscale(.3)}
+@media(min-width:900px){.contato .wrap{grid-template-columns:1fr 1.2fr;gap:60px}}
+.rodape{border-top:1px solid var(--linha);padding:40px 0 100px;font-size:13.5px;color:var(--cinza);text-align:center}
+.rodape .nome{font-family:'Antic Didone',serif;font-size:24px;letter-spacing:.14em;color:var(--ouro);margin-bottom:6px}
+.rodape .aviso{max-width:620px;margin:16px auto 0}
+.rodape .assina{margin-top:12px;color:var(--creme)}
+.rodape .assina a{font-weight:700;text-decoration:underline}
+.flut{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#1F8F4E;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.flut svg{width:30px;height:30px}
+@media(max-width:600px){.flut{width:52px;height:52px;right:14px;bottom:14px}.flut svg{width:26px;height:26px}section{padding:62px 0}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#inicio">CHOKO BROWNIE</a>
+    <nav><a href="#cardapio">Mais pedidos</a><a href="#loja">A loja</a><a href="#vozes">Clientes</a><a href="#planejar">Encomendar</a><a href="#contato">Endereço</a></nav>
+    <a class="btn" href="https://wa.me/5585999845563?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Choko%20Brownie%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg><span>Encomendar</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <img src="img/foto1.jpg" alt="Fachada iluminada da Choko Brownie à noite, na Sapiranga" width="1080" height="718">
+  <div class="wrap">
+    <p class="cap">Sapiranga · Fortaleza</p>
+    <h1>Uma loja inteira só de <em>doces, bolos e sobremesas.</em></h1>
+    <p>Pistache, cheesecake, tortas de morango e café para comer aqui. E o bolo do seu aniversário por encomenda, para retirar ou receber.</p>
+    <div class="acoes">
+      <a class="btn" href="#planejar">Encomendar um bolo</a>
+      <a class="btn linha" href="#contato">Como chegar</a>
+    </div>
+    <div class="nota"><b>4,8</b><div><i>★★★★★</i><br>205 avaliações no Google</div></div>
+  </div>
+</section>
+
+<section id="cardapio">
+  <div class="wrap">
+    <p class="cap">O que mais aparece nas avaliações</p>
+    <h2>Os favoritos, nas palavras de quem prova</h2>
+    <p class="lead">Contagem dos temas que o Google destaca entre as avaliações da Choko Brownie.</p>
+    <div class="menu">
+      <div class="item pist"><h3>Linha de pistache</h3><span class="n">9 avaliações</span><p>“Foi a linha de doces com pistache que me conquistou de verdade.” · Samuel</p></div>
+      <div class="item"><h3>Cheesecake</h3><span class="n">7 avaliações</span><p>Entre as sobremesas mais lembradas por quem visita a loja.</p></div>
+      <div class="item"><h3>Morango e tortas</h3><span class="n">6 + 6 avaliações</span><p>Tortas e sobremesas com morango, para a vitrine ou para levar.</p></div>
+      <div class="item"><h3>Café</h3><span class="n">6 avaliações</span><p>“A comida é incrível, e o café também.” · Eder</p></div>
+      <div class="item"><h3>Bolos de aniversário</h3><span class="n">sob encomenda</span><p>“Essas fotos são só alguns dos milhares de pedidos que já fiz e recomendei para amigos e familiares!” · Kaolin</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="conselho">
+  <div class="wrap">
+    <div>
+      <p class="cap">Encomenda com conselho</p>
+      <blockquote>“Elas dão dicas no momento de fazer alguma encomenda: se você escolher esses dois sabores pode ser que fique muito doce, e nisso o cliente acaba escolhendo uma combinação melhor de sabores.”<cite>Kaolin, sobre a encomenda do bolo de aniversário</cite></blockquote>
+    </div>
+    <div class="lado">
+      <p>Vai encomendar um bolo e não sabe que sabores combinar? Responda o questionário abaixo: a equipe recebe seu pedido organizado e ajuda a fechar a melhor combinação.</p>
+      <a class="btn" href="#planejar">Começar minha encomenda</a>
+    </div>
+  </div>
+</section>
+
+<section class="loja" id="loja">
+  <div class="wrap">
+    <p class="cap">A loja</p>
+    <h2>Para sentar, tomar um café e voltar toda sexta</h2>
+    <p class="lead">“Toda sexta-feira é tradição passar por aqui com meus filhos para comprar doces. Todas as atendentes conhecem eles pelo nome.” · Lauro</p>
+    <div class="grade">
+      <figure class="a"><img src="img/foto3.jpg" alt="Fachada da Choko Brownie com vitrine iluminada e balcão" width="840" height="720" loading="lazy"><figcaption>Fachada e salão</figcaption></figure>
+      <figure class="b"><img src="img/foto2.jpg" alt="Sacola da Choko Brownie sobre mesa da loja" width="900" height="1200" loading="lazy"><figcaption>Para levar</figcaption></figure>
+      <figure class="c"><img src="img/foto4.jpg" alt="Bolo de aniversário com acabamento rosé brilhante" width="675" height="770" loading="lazy"><figcaption>Bolo sob encomenda</figcaption></figure>
+    </div>
+    <div class="fatos">
+      <div><b>Ambiente climatizado</b><span>Salão interno e área externa, como descrevem os clientes.</span></div>
+      <div><b>Acessível</b><span>Entrada e estacionamento com acessibilidade para cadeira de rodas.</span></div>
+      <div><b>Comer aqui, retirar ou receber</b><span>Consumo no local, retirada na loja e entrega.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="vozes" id="vozes">
+  <div class="wrap">
+    <p class="cap">Clientes</p>
+    <h2>Quem já é da casa</h2>
+    <div class="cards">
+      <article class="card"><p>“Sempre pedi por delivery ou retirada e hoje, pela primeira vez, eu e meu esposo fomos comer no local e ficamos simplesmente ENCANTADOS! O ambiente é maravilhoso, super aconchegante.”</p><footer><b>Clara</b> · comeu no local</footer></article>
+      <article class="card"><p>“Sou cliente há mais de 7 anos e amo os produtos da Chokobrownie. Nossa família tem um carinho muito grande pela empresa.”</p><footer><b>Katiellen</b> · cliente de família</footer></article>
+      <article class="card"><p>“Ambiente muito agradável, com doces e bolos excepcionais, de qualidade impecável! … Equipe atenciosa e muito cordial.”</p><footer><b>Levi</b></footer></article>
+      <article class="card"><p>“O atendimento da atendente Sabrina foi tão atencioso, acolhedor e prestativo… Além disso, os bolos estavam maravilhosos, todos gostaram muito!”</p><footer><b>Thyci</b> · encomenda de bolos</footer></article>
+      <article class="card"><p>“Loja exclusivamente de doces, bolos e sobremesas. O preço é justificável na qualidade de todos os produtos.”</p><footer><b>Lara</b></footer></article>
+      <article class="card"><p>“Sempre tudo maravilhoso, impossível resistir. O atendimento sempre primoroso e cada doce é melhor que o outro.”</p><footer><b>Sidney</b></footer></article>
+    </div>
+  </div>
+</section>
+
+<section class="planejar" id="planejar">
+  <div class="wrap">
+    <div class="cab">
+      <p class="cap">Encomendar</p>
+      <h2>Monte sua encomenda em 6 toques</h2>
+      <p class="lead">O pedido chega organizado no WhatsApp da loja, com data, quantidade e sabores.</p>
+    </div>
+    <div id="planner"></div>
+  </div>
+</section>
+
+<section class="contato" id="contato" style="background:var(--noite2)">
+  <div class="wrap">
+    <div>
+      <p class="cap">Endereço</p>
+      <h2>Na Sapiranga, lojas 9 e 10</h2>
+      <div class="dados">
+        <div><b>Endereço</b>R. Crisanto Moreira da Rocha, 1600 - Lj 9 e 10, Sapiranga-Coité, Fortaleza - CE</div>
+        <div><b>WhatsApp</b>(85) 99984-5563</div>
+        <div><b>Atendimento</b>Consumo no local, retirada na loja e entrega</div>
+      </div>
+      <a class="btn" href="https://wa.me/5585999845563?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Choko%20Brownie%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+    <div class="mapa"><iframe title="Mapa da Choko Brownie" loading="lazy" src="https://maps.google.com/maps?q=R.%20Crisanto%20Moreira%20da%20Rocha%2C%201600%20-%20Sapiranga%2C%20Fortaleza%20-%20CE%2C%2060833-022&z=16&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="nome">CHOKO BROWNIE</div>
+    <div>Doces, bolos e sobremesas · Sapiranga, Fortaleza - CE</div>
+    <p class="aviso">Prévia demonstrativa criada por Feito por Camila. Fotos e avaliações públicas do Google, usadas apenas para esta proposta.</p>
+    <p class="assina">Site criado por <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">Feito por Camila</a> · conheça meu trabalho: <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">mktcamila.github.io/feito-por-camila</a></p>
+  </div>
+</footer>
+
+<a class="flut" href="https://wa.me/5585999845563?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Choko%20Brownie%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener" aria-label="WhatsApp da Choko Brownie"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></a>
+
+<script>(function(){var h=document.getElementById('top');function f(){h.classList.toggle('solido',window.scrollY>40)}window.addEventListener('scroll',f,{passive:true});f();})();</script>
+<script src="../assets/planner.js"></script>
+<script>Planner.mount('#planner',{empresa:'Choko Brownie',whatsapp:'5585999845563',saudacao:'Olá, Choko Brownie!',intro:'Montei minha encomenda pelo site:',cta:'Enviar encomenda no WhatsApp',tituloResultado:'Sua encomenda está pronta para enviar',fecho:'Podem me ajudar a fechar os sabores?',
+theme:{accent:'#D2AE66',ink:'#F3EADB',bg:'#15110E',card:'#1F1915',line:'#3A302A',muted:'#B9AD9C',onAccent:'#1A140F',fontH:"'Antic Didone',Didot,serif"},
+marcos:false,
+recomendar:function(r,m){var t='';var s=r.sabor||'';
+if(s.indexOf('dica')>-1)t='Ótimo: a equipe costuma sugerir combinações de sabores para o bolo não ficar doce demais.';
+else if(s.indexOf('Pistache')>-1)t='Pistache é o sabor mais citado nas avaliações. Peça à equipe as opções da linha.';
+else t='Anote o sabor escolhido e peça uma sugestão de combinação: a equipe ajuda a equilibrar o doce.';
+if(m===null)t+=' Sem data ainda? Mande a mensagem assim mesmo para tirar dúvidas.';
+else if(m<0)t+=' Confira a data: ela parece já ter passado.';
+else if(m<1)t+=' Para datas próximas, chame hoje e confirme a disponibilidade.';
+return t;},
+steps:[{id:'ocasiao',q:'Qual é a ocasião?',type:'choice',options:['Aniversário','Comemoração em família','Encontro com amigos','Presente para alguém','Outra'],resumo:'Ocasião'},
+{id:'data',q:'Para quando é?',type:'date',noDate:'Ainda sem data',resumo:'Data'},
+{id:'pessoas',q:'Para quantas pessoas?',type:'choice',options:['Até 10','10 a 20','20 a 40','Mais de 40'],resumo:'Pessoas'},
+{id:'itens',q:'O que você quer encomendar?',hint:'Pode marcar mais de um.',type:'multi',options:['Bolo','Torta','Cheesecake','Doces','Brownies'],resumo:'Pedido'},
+{id:'sabor',q:'Já tem um sabor em mente?',type:'choice',options:['Pistache','Chocolate','Morango','Ainda não sei, quero uma dica'],resumo:'Sabor'},
+{id:'receber',q:'Como prefere receber?',type:'choice',options:['Retirar na loja','Entrega (confirmar bairro)'],resumo:'Recebimento'}]});</script>
+<script src="../assets/rastreio.js" defer></script>
+</body>
+</html>

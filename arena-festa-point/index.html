@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Arena Festa Point · Espaço de festas, eventos e futebol na Parangaba</title>
+<meta name="description" content="Arena Festa Point: espaço amplo, ventilado e ao ar livre na Parangaba, Fortaleza, com campo de gramado natural para festas infantis, aniversários, confraternizações e eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#14213D;--azul2:#1D2E52;--lima:#B8E04A;--laranja:#FF7A1A;--laranja-txt:#C2530A;--branco:#FFFFFF;--gelo:#F2F5EC;--tinta:#141B2B;--cinza:#4E5868}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--tinta);background:var(--gelo)}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;line-height:.95;margin:0;letter-spacing:.005em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:19px;border-radius:6px;padding:13px 22px;border:2px solid transparent}
+.btn-lima{background:var(--lima);color:var(--azul)}
+.btn-laranja{background:var(--laranja);color:var(--azul)}
+.btn-borda{border-color:var(--lima);color:var(--lima)}
+.btn-borda-esc{border-color:var(--azul);color:var(--azul)}
+/* topo */
+.topo{position:sticky;top:0;z-index:20;background:var(--azul);color:#fff;border-bottom:3px solid var(--lima)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
+.marca{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(18px,5.4vw,23px);text-transform:uppercase;text-decoration:none;letter-spacing:.02em;white-space:nowrap}
+.marca span{color:var(--lima)}
+.topo nav{display:none;gap:22px;font-size:15px;font-weight:500}.topo nav a{text-decoration:none}
+.topo .btn{font-size:15px;padding:7px 11px;flex:0 0 auto}
+/* hero */
+.hero{background:var(--azul);color:#fff;position:relative;overflow:hidden;padding:38px 0 0}
+.campo{position:absolute;inset:0;opacity:.13;pointer-events:none}
+.hero .wrap{position:relative}
+.placar{display:inline-flex;align-items:stretch;border:2px solid var(--lima);border-radius:6px;overflow:hidden;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase}
+.placar span{padding:6px 12px;font-weight:600;font-size:15px;letter-spacing:.06em;display:flex;align-items:center}
+.placar b{background:var(--lima);color:var(--azul);padding:6px 12px;font-size:22px;font-weight:800;white-space:nowrap}
+.hero h1{font-size:clamp(50px,14vw,128px);margin:18px 0 16px}
+.hero h1 .l{color:var(--lima)}.hero h1 .o{color:var(--laranja)}
+.hero p{max-width:560px;color:#CDD6E6;font-size:clamp(17px,2.2vw,20px);margin:0 0 24px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:10px}
+.foto{margin:36px 0 0;position:relative}
+.foto img{width:100%;height:clamp(220px,50vw,500px);object-fit:cover;border-radius:10px 10px 0 0;border:4px solid var(--lima);border-bottom:0}
+.foto figcaption{position:absolute;right:14px;top:14px;background:var(--laranja);color:var(--azul);font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;font-size:16px;padding:5px 10px;border-radius:4px;transform:rotate(3deg)}
+/* trio */
+.trio{background:var(--lima);padding:34px 0}
+.trio .wrap{display:grid;gap:18px}
+.trio div{display:flex;align-items:center;gap:14px}
+.trio svg{flex:0 0 44px;width:44px;height:44px}
+.trio h3{font-size:30px;color:var(--azul)}
+.trio p{margin:0;font-size:15px;color:#2A3A1A;font-weight:500}
+/* cabe tudo */
+.cabe{padding:68px 0}
+.cabe h2{font-size:clamp(40px,9vw,80px);color:var(--azul)}
+.cabe h2 span{color:var(--laranja-txt)}
+.cabe .sub{color:var(--cinza);max-width:600px;margin:14px 0 30px}
+.lista{display:grid;gap:12px}
+.cartela{background:#fff;border-radius:10px;padding:20px 22px;border-left:6px solid var(--laranja);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.cartela h3{font-size:27px;color:var(--azul)}
+.cartela p{margin:4px 0 0;color:var(--cinza);font-size:15.5px}
+.cartela .n{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:44px;color:#DDE4D0;line-height:1}
+/* eventos */
+.eventos{background:var(--azul2);color:#fff;padding:68px 0}
+.eventos h2{font-size:clamp(38px,8vw,72px)}
+.eventos h2 span{color:var(--lima)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;font-size:20px;letter-spacing:.03em;border:2px solid rgba(184,224,74,.6);border-radius:40px;padding:8px 18px}
+.dono{margin-top:34px;background:var(--azul);border-radius:10px;padding:22px;border:1px dashed rgba(255,255,255,.25)}
+.dono p{margin:0;font-size:19px}
+.dono b{color:var(--lima);display:block;margin-top:8px;font-size:15px}
+/* torcida */
+.torcida{padding:68px 0}
+.torcida h2{font-size:clamp(38px,8vw,72px);color:var(--azul)}
+.torcida .sub{color:var(--cinza);margin:12px 0 28px}
+.grade{display:grid;gap:14px}
+.dep{background:#fff;border-radius:10px;padding:22px;box-shadow:0 6px 0 var(--lima)}
+.dep p{margin:0 0 12px;font-size:17px}
+.dep b{font-family:'Barlow Condensed',sans-serif;font-size:20px;text-transform:uppercase;color:var(--laranja-txt)}
+/* planner */
+.planejar{background:#E4EBD5;padding:68px 0}
+.planejar h2{font-size:clamp(38px,8vw,72px);color:var(--azul)}
+.planejar .sub{color:var(--cinza);max-width:640px;margin:12px 0 28px}
+/* contato */
+.contato{background:var(--azul);color:#fff;padding:68px 0}
+.contato .wrap{display:grid;gap:26px}
+.contato h2{font-size:clamp(38px,8vw,72px)}
+.contato h2 span{color:var(--lima)}
+.contato p{color:#CDD6E6;margin:10px 0}
+.contato .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.mapa iframe{width:100%;height:300px;border:0;border-radius:10px}
+.rod{background:#0D1629;color:#9FAAC0;text-align:center;padding:30px 20px 92px;font-size:14px}
+.rod .demo{font-size:13px;margin-top:8px}
+.rod .assin{margin-top:14px;color:#fff}.rod .assin a{font-weight:600}
+.flutua{position:fixed;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:30}
+.flutua svg{width:28px;height:28px;fill:#fff}
+@media(min-width:760px){
+ .topo nav{display:flex}
+ .trio .wrap{grid-template-columns:repeat(3,1fr)}
+ .lista{grid-template-columns:1fr 1fr}
+ .grade{grid-template-columns:repeat(3,1fr)}
+ .contato .wrap{grid-template-columns:1fr 1fr;align-items:center}
+ .flutua{width:60px;height:60px}
+}
+</style>
+</head>
+<body>
+<header class="topo"><div class="wrap">
+ <a class="marca" href="#">Arena <span>Festa Point</span></a>
+ <nav><a href="#espaco">Espaço</a><a href="#eventos">Eventos</a><a href="#avaliacoes">Avaliações</a><a href="#planejar">Reserve</a><a href="#contato">Contato</a></nav>
+ <a class="btn btn-lima" href="https://wa.me/5585985152444?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Arena%20Festa%20Point%20e%20quero%20saber%20sobre%20datas%20para%20uma%20festa." target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero">
+ <svg class="campo" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#B8E04A" stroke-width="3"><rect x="20" y="20" width="360" height="560"/><path d="M20 300h360"/><circle cx="200" cy="300" r="60"/><rect x="110" y="20" width="180" height="80"/><rect x="110" y="500" width="180" height="80"/></svg>
+ <div class="wrap">
+  <div class="placar"><b>4,5 ★</b><span>107 avaliações no Google</span></div>
+  <h1>Espaço pra <span class="l">festa</span>.<br>Campo pra <span class="o">jogo</span>.</h1>
+  <p>Na Parangaba, um espaço amplo, ventilado e ao ar livre, com campo de gramado natural e lugar para todos os brinquedos da festa.</p>
+  <div class="acoes">
+   <a class="btn btn-lima" href="#planejar">Reservar minha data</a>
+   <a class="btn btn-borda" href="https://wa.me/5585985152444?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20visita%20%C3%A0%20Arena%20Festa%20Point." target="_blank" rel="noopener">Agendar visita</a>
+  </div>
+  <figure class="foto"><img src="img/foto1.jpg" alt="Brinquedos infláveis montados no gramado da Arena Festa Point, com palmeiras e área coberta ao fundo" width="1400" height="788"><figcaption>Cabe todos os brinquedos</figcaption></figure>
+ </div>
+</section>
+
+<section class="trio" id="espaco"><div class="wrap">
+ <div><svg viewBox="0 0 44 44" fill="none" stroke="#14213D" stroke-width="3" stroke-linecap="round"><path d="M4 16h24a5 5 0 1 0-5-5M4 24h32a5 5 0 1 1-5 5M4 32h16"/></svg><div><h3>Ventilado</h3><p>a palavra que mais se repete nas avaliações</p></div></div>
+ <div><svg viewBox="0 0 44 44" fill="none" stroke="#14213D" stroke-width="3" stroke-linejoin="round"><path d="M4 4h12M4 4v12M40 4H28M40 4v12M4 40h12M4 40V28M40 40H28M40 40V28"/></svg><div><h3>Amplo</h3><p>“espaço grande”, “bem espaçoso”, “arejado”</p></div></div>
+ <div><svg viewBox="0 0 44 44" fill="none" stroke="#14213D" stroke-width="3" stroke-linecap="round"><circle cx="22" cy="18" r="8"/><path d="M22 26v14M14 40h16"/></svg><div><h3>Fácil acesso</h3><p>“local de fácil acesso”, “bem acessível”</p></div></div>
+</div></section>
+
+<section class="cabe"><div class="wrap">
+ <h2>Cabe <span>tudo</span>.</h2>
+ <p class="sub">Os clientes contam o que conseguiram montar aqui. Espaço é o que não falta.</p>
+ <div class="lista">
+  <div class="cartela"><div><h3>Pula-pula gigante</h3><p>“Conseguimos colocar pula-pula gigante…”</p></div><span class="n">01</span></div>
+  <div class="cartela"><div><h3>Piscina de bolinhas</h3><p>“…piscina de bolinhas para os menores…”</p></div><span class="n">02</span></div>
+  <div class="cartela"><div><h3>Futebol de sabão</h3><p>“…e futebol de sabão para as crianças maiores!”</p></div><span class="n">03</span></div>
+  <div class="cartela"><div><h3>Campo de gramado natural</h3><p>Para a festa e para o futebol da turma.</p></div><span class="n">04</span></div>
+ </div>
+</div></section>
+
+<section class="eventos" id="eventos"><div class="wrap">
+ <h2>Festas, eventos <span>e futebol</span></h2>
+ <div class="chips"><span>Aniversário infantil</span><span>Aniversário</span><span>Confraternização</span><span>Evento corporativo</span><span>Festa ao ar livre</span><span>Futebol</span></div>
+ <div class="dono"><p>“Espaço grande que cabe todos os brinquedos. E o dono nos ajuda em tudo. Obrigada!”</p><b>Irlânia · cliente no Google</b></div>
+</div></section>
+
+<section class="torcida" id="avaliacoes"><div class="wrap">
+ <h2>A torcida aprova</h2>
+ <p class="sub">Nota 4,5 com 107 avaliações no Google. Alguns trechos:</p>
+ <div class="grade">
+  <article class="dep"><p>“Excelente espaço para eventos ao ar livre!!! […] Perfeito em termos de espaço. […] Super vale a pena alugar!!!!”</p><b>Roberta</b></article>
+  <article class="dep"><p>“Espaço amplo, arejado! Local ótimo para eventos e confraternizações! O campo com gramado natural… toda uma estrutura para sua festa ser realizada com comodidade e segurança!”</p><b>Julyanna</b></article>
+  <article class="dep"><p>“Excelente local para festas, tudo muito organizado, limpo, decorado. Super recomendo!”</p><b>Simone</b></article>
+  <article class="dep"><p>“Só amei o local… Local de fácil acesso, bem ventilado, ambiente para fazer festas e confraternizações… parabéns.”</p><b>Erika</b></article>
+  <article class="dep"><p>“Excelente lugar para eventos corporativos e pessoais.”</p><b>Elton</b></article>
+  <article class="dep"><p>“Ótimo lugar para realizar festas, ambiente bem aberto.”</p><b>Roberto</b></article>
+ </div>
+</div></section>
+
+<section class="planejar" id="planejar"><div class="wrap">
+ <h2>Reserve sua data</h2>
+ <p class="sub">Responda rapidinho e o pedido chega organizado no WhatsApp da Arena Festa Point.</p>
+ <div id="planner"></div>
+</div></section>
+
+<section class="contato" id="contato"><div class="wrap">
+ <div>
+  <h2>Bora <span>conhecer?</span></h2>
+  <p><b style="color:#fff">R. Osvaldo Aranha, 34</b><br>Parangaba · Fortaleza - CE, 60720-840</p>
+  <p>WhatsApp: (85) 98515-2444</p>
+  <p style="font-size:14.5px">Entrada e banheiro com acessibilidade para cadeira de rodas, segundo o perfil no Google.</p>
+  <div class="acoes">
+   <a class="btn btn-lima" href="https://wa.me/5585985152444?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Arena%20Festa%20Point%20e%20quero%20saber%20sobre%20datas%20para%20uma%20festa." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+   <a class="btn btn-borda" href="https://www.google.com/maps/search/?api=1&amp;query=Arena+Festa+Point+R.+Osvaldo+Aranha+34+Parangaba+Fortaleza" target="_blank" rel="noopener">Como chegar</a>
+  </div>
+ </div>
+ <div class="mapa"><iframe title="Mapa da Arena Festa Point" loading="lazy" src="https://maps.google.com/maps?q=R.%20Osvaldo%20Aranha%2C%2034%20-%20Parangaba%2C%20Fortaleza%20-%20CE%2C%2060720-840&amp;z=16&amp;output=embed"></iframe></div>
+</div></section>
+
+<footer class="rod">
+ Arena Festa Point · Parangaba, Fortaleza - CE
+ <div class="demo">Prévia demonstrativa criada por Feito por Camila. Fotos e avaliações públicas do Google, usadas apenas para esta proposta.</div>
+ <div class="assin">Site criado por <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">Feito por Camila</a> · conheça meu trabalho: <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">mktcamila.github.io/feito-por-camila</a></div>
+</footer>
+
+<a class="flutua" href="https://wa.me/5585985152444?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Arena%20Festa%20Point%20e%20quero%20saber%20sobre%20datas%20para%20uma%20festa." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script src="../assets/planner.js"></script>
+<script>Planner.mount('#planner',{empresa:'Arena Festa Point',whatsapp:'5585985152444',saudacao:'Olá, Arena Festa Point!',intro:'Montei meu pedido de reserva pelo site:',cta:'Enviar pedido no WhatsApp',tituloResultado:'Seu pedido de reserva está pronto',fecho:'Essa data está livre? Podemos conversar?',
+theme:{accent:'#14213D',ink:'#141B2B',bg:'#F2F5EC',card:'#fff',line:'#D6DEC4',muted:'#4E5868',onAccent:'#fff',fontH:"'Barlow Condensed',sans-serif"},
+marcos:[{m:3,t:'Consultar a data e reservar o espaço'},{m:2,t:'Visitar a Arena e planejar onde ficam os brinquedos'},{m:1,t:'Fechar brinquedos, comida e lista de convidados'}],
+recomendar:function(r,m){var t='',tipo=r.tipo||'';
+if(tipo.indexOf('infantil')>-1)t='Festa de criança aqui tem espaço para brinquedos grandes. Liste o que pretende montar para a Arena ajudar a organizar o espaço.';
+else if(tipo.indexOf('corporativo')>-1||tipo.indexOf('Confraterniza')>-1)t='Para confraternização ou evento de empresa, informe o número de pessoas e se quer usar o campo.';
+else if(tipo.indexOf('Futebol')>-1)t='Diga quantas pessoas vão jogar e se vai ter festa depois: o espaço recebe as duas coisas.';
+else t='Conte o estilo da festa e quantos convidados espera: a Arena confirma a disponibilidade da data.';
+if(m===null)t+=' Ainda sem data? Pergunte os fins de semana livres.';
+else if(m>=0&&m<1)t+=' A data está perto: chame hoje.';
+else if(m>=0)t+=' Quanto antes reservar, melhor.';
+return t;},
+steps:[{id:'tipo',q:'O que vai rolar?',type:'choice',options:['Aniversário infantil','Aniversário','Confraternização','Evento corporativo','Futebol com festa','Outro evento'],resumo:'Evento'},
+{id:'data',q:'Qual é a data?',type:'date',noDate:'Ainda sem data',resumo:'Data'},
+{id:'conv',q:'Quantos convidados, mais ou menos?',type:'choice',options:['Até 30','30 a 60','60 a 100','Mais de 100'],resumo:'Convidados'},
+{id:'usar',q:'O que você pretende montar ou usar?',hint:'Pode marcar mais de um.',type:'multi',options:['Brinquedos infláveis (pula-pula etc.)','Piscina de bolinhas','Futebol de sabão','Campo de gramado','Só o espaço para a festa','Ainda não sei'],resumo:'Vou usar'},
+{id:'visita',q:'Quer agendar uma visita antes?',type:'choice',options:['Sim, quero visitar','Não precisa','Prefiro ver mais fotos primeiro'],resumo:'Visita'}]});</script>
+<script src="../assets/rastreio.js" defer></script>
+</body>
+</html>

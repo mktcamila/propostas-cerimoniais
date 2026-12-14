@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Banda Melodia · Banda para casamentos e festas em Fortaleza</title>
+<meta name="description" content="Banda Melodia: banda para casamentos e festas em Fortaleza. Repertório das canções mais calmas às mais elétricas. Nota 4,9 no Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#0D1B2A;--noite2:#14273B;--fumaca:#4FB8B2;--fum-txt:#1F6F6B;--papel:#F4ECDF;--papel2:#EADFCC;--fita:#E9C46A;--brasa:#E76F51;--tinta:#14202E;--cinza:#5B6573}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Public Sans',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--tinta);background:var(--papel)}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+h1,h2,h3{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.01em}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;border-radius:6px;padding:15px 22px;font-size:16px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.btn-wa{background:var(--fita);color:var(--noite)}
+.btn-linha{border:2px solid var(--papel);color:var(--papel)}
+/* topo */
+.cab{position:sticky;top:0;z-index:20;background:var(--noite);color:var(--papel);border-bottom:1px solid #22384f}
+.cab .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:14px}
+.marca{font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:24px;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.marca span{color:var(--fumaca)}
+.menu{display:flex;gap:22px}.menu a{text-decoration:none;font-size:15px;opacity:.85}.menu a:hover{opacity:1;color:var(--fita)}
+.cab .btn{padding:9px 14px;font-size:14px}
+@media(max-width:760px){.menu{display:none}}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 80% 20%,#1d3d55 0%,var(--noite) 60%);color:var(--papel);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
+.hero h1{font-size:clamp(54px,8.4vw,112px)}
+.hero h1 em{font-style:normal;color:var(--fita);display:block}
+.hero h1 .calma{color:var(--fumaca)}
+.hero p.sub{font-size:19px;max-width:520px;margin:22px 0 28px;color:#D7DEE6}
+.nota{display:inline-flex;gap:10px;align-items:center;border:1px solid #2f4a63;border-radius:40px;padding:6px 14px;margin-bottom:22px;color:#D7DEE6}
+.nota b{color:var(--fita)}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.foto-palco{position:relative}
+.foto-palco img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;filter:saturate(1.05)}
+.foto-palco .mono{position:absolute;left:-14px;bottom:28px;background:var(--fita);color:var(--noite);padding:8px 12px;transform:rotate(-3deg)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:30px;gap:26px}.foto-palco{order:-1}.foto-palco img{aspect-ratio:auto;height:40vh;object-position:50% 20%}.foto-palco .mono{left:10px;bottom:-12px}}
+/* termômetro */
+.tempo{background:var(--noite2);color:var(--papel);padding:46px 0 50px}
+.tempo h2{font-size:clamp(30px,4vw,44px);margin-bottom:22px}
+.barra{height:16px;border-radius:10px;background:linear-gradient(90deg,var(--fumaca),#9fd1b9 40%,var(--fita) 70%,var(--brasa));position:relative}
+.marcas{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;gap:10px}
+.marcas div{font-size:15px;color:#C8D2DC}.marcas div:nth-child(2){text-align:center}.marcas div:nth-child(3){text-align:right}
+.marcas b{display:block;font-family:'Big Shoulders Display',sans-serif;font-size:24px;text-transform:uppercase;color:var(--papel)}
+.tempo .fonte{margin-top:22px;font-size:15px;color:#AFC0CF;font-style:italic}
+@media(max-width:560px){.marcas{grid-template-columns:1fr}.marcas div,.marcas div:nth-child(2),.marcas div:nth-child(3){text-align:left}}
+/* setlist */
+.setlist{padding:72px 0}
+.setlist .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.setlist h2{font-size:clamp(40px,5.4vw,68px)}
+.setlist .intro p{color:var(--cinza);max-width:380px}
+.folha{background:#fffdf8;border:1px solid var(--papel2);padding:34px 30px 26px;position:relative;box-shadow:0 18px 40px rgba(13,27,42,.10);transform:rotate(.6deg)}
+.folha:before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:28px;margin-left:-60px;background:rgba(233,196,106,.75);transform:rotate(-2deg)}
+.folha ol{list-style:none;margin:0;padding:0;counter-reset:f}
+.folha li{counter-increment:f;display:grid;grid-template-columns:52px 1fr;gap:6px;padding:14px 0;border-bottom:1px dashed #d9ccb6}
+.folha li:last-child{border-bottom:0}
+.folha li:before{content:counter(f,decimal-leading-zero);font-family:'IBM Plex Mono',monospace;color:var(--fum-txt);font-size:15px;padding-top:6px}
+.folha b{font-family:'Big Shoulders Display',sans-serif;font-size:28px;text-transform:uppercase;line-height:1.05;display:block}
+.folha small{color:var(--cinza);font-size:14.5px}
+@media(max-width:820px){.setlist .wrap{grid-template-columns:1fr;gap:30px}.folha{transform:none;padding:28px 20px 18px}}
+/* formações */
+.formacoes{background:var(--noite);color:var(--papel);padding:70px 0}
+.formacoes h2{font-size:clamp(36px,5vw,60px);margin-bottom:10px}
+.formacoes .lead{color:#C8D2DC;max-width:620px;margin:0 0 34px}
+.grade{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.grade figure{margin:0;position:relative;overflow:hidden;border-radius:4px;background:#0a1520}
+.grade img{width:100%;height:100%;object-fit:cover}
+.grade .g1{grid-row:span 2;height:520px}.grade .g1 img{object-position:50% 30%}
+.grade .g2,.grade .g3{height:251px}.grade .g2 img{object-position:50% 35%}.grade .g3 img{object-position:50% 18%}
+.grade figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(8,16,26,.9));font-size:15px}
+.grade figcaption b{display:block;font-family:'Big Shoulders Display',sans-serif;font-size:24px;text-transform:uppercase}
+@media(max-width:700px){.grade{grid-template-columns:1fr}.grade .g1{min-height:0;height:440px}.grade .g2,.grade .g3{height:300px}}
+/* depoimentos */
+.vozes{padding:72px 0;background:var(--papel)}
+.vozes h2{font-size:clamp(36px,5vw,60px)}
+.vozes .topo{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.vozes .topo p{margin:0;color:var(--cinza)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fffdf8;border:1px solid var(--papel2);border-top:5px solid var(--fumaca);padding:24px 22px;border-radius:2px}
+.card:nth-child(3n+2){border-top-color:var(--fita)}.card:nth-child(3n){border-top-color:var(--brasa)}
+.card p{margin:0 0 14px;font-size:16.5px}
+.card .quem{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+.card.grande{grid-column:span 2;background:var(--noite);color:var(--papel);border-color:var(--noite);border-top-color:var(--fita)}
+.card.grande p{font-size:21px;line-height:1.45}.card.grande .quem{color:#AFC0CF}
+.curtos{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.curtos span{background:var(--papel2);padding:8px 14px;border-radius:30px;font-size:15px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}.card.grande{grid-column:auto}}
+/* planejar */
+.planejar{background:var(--noite2);padding:72px 0;color:var(--papel)}
+.planejar .cab-sec{max-width:680px;margin:0 auto 30px;text-align:center}
+.planejar h2{font-size:clamp(38px,5vw,60px);margin:10px 0}
+.planejar .cab-sec p{color:#C8D2DC;margin:0}
+.planejar .mono{color:var(--fita)}
+/* contato */
+.contato{padding:70px 0;background:var(--fita);color:var(--noite)}
+.contato .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.contato h2{font-size:clamp(40px,6vw,76px)}
+.contato p{font-size:18px;max-width:520px}
+.contato .btn-wa{background:var(--noite);color:var(--papel);font-size:18px;padding:18px 26px}
+.contato .dados{background:rgba(255,255,255,.45);padding:22px;border-radius:6px;font-size:16px}
+.contato .dados div{padding:8px 0;border-bottom:1px solid rgba(13,27,42,.15)}.contato .dados div:last-child{border:0}
+.contato .dados b{display:block;font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
+@media(max-width:760px){.contato .wrap{grid-template-columns:1fr}}
+/* rodapé */
+.rod{background:var(--noite);color:#AFC0CF;text-align:center;padding:34px 22px 90px;font-size:14px}
+.rod .demo{margin-top:8px;font-size:13px;opacity:.85}
+.rod .assin{margin-top:14px;color:var(--papel);font-size:15px}.rod .assin a{color:var(--fita)}
+.flutua{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:30}
+.flutua svg{width:30px;height:30px;fill:#fff}
+@media(max-width:560px){.flutua{width:52px;height:52px}.flutua svg{width:26px;height:26px}}
+</style>
+</head>
+<body>
+
+<header class="cab"><div class="wrap">
+ <a class="marca" href="#">BANDA <span>MELODIA</span></a>
+ <nav class="menu"><a href="#setlist">Por que a Melodia</a><a href="#formacoes">No palco</a><a href="#vozes">Clientes</a><a href="#planejar">Planejar</a></nav>
+ <a class="btn btn-wa" href="https://wa.me/5585999333349?text=Ol%C3%A1%2C%20Banda%20Melodia!%20Vi%20o%20site%20e%20quero%20saber%20a%20disponibilidade%20para%20a%20minha%20festa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div>
+  <div class="nota"><b>★ 4,9</b> 19 avaliações no Google</div>
+  <h1><span class="calma">Das mais calmas</span><em>às mais elétricas.</em></h1>
+  <p class="sub">A Banda Melodia toca em casamentos e festas em Fortaleza com músicos de alto nível e um repertório que acompanha a noite inteira. No fim, quem fala são os convidados.</p>
+  <div class="acoes">
+   <a class="btn btn-wa" href="https://wa.me/5585999333349?text=Ol%C3%A1%2C%20Banda%20Melodia!%20Vi%20o%20site%20e%20quero%20saber%20a%20disponibilidade%20para%20a%20minha%20festa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Consultar minha data</a>
+   <a class="btn btn-linha" href="#planejar">Montar meu pedido</a>
+  </div>
+ </div>
+ <div class="foto-palco"><img src="img/foto1.jpg" alt="Cantores da Banda Melodia no palco" width="600" height="713"><span class="mono">Ao vivo · Banda Melodia</span></div>
+</div></section>
+
+<section class="tempo"><div class="wrap">
+ <div class="mono" style="color:var(--fita);margin-bottom:10px">O termômetro da noite</div>
+ <h2>Uma banda para todos os momentos da festa</h2>
+ <div class="barra" role="img" aria-label="Do repertório mais calmo ao mais elétrico"></div>
+ <div class="marcas">
+  <div><b>As mais calmas</b>para emocionar</div>
+  <div><b>As mais variadas</b>para todos os convidados</div>
+  <div><b>As mais elétricas</b>para lotar a pista</div>
+ </div>
+ <p class="fonte">“Canções das mais variadas, desde as mais calmas até às mais elétricas!! Todos do casamento elogiaram demais!!” · avaliação no Google, casamento</p>
+</div></section>
+
+<section class="setlist" id="setlist"><div class="wrap">
+ <div class="intro">
+  <div class="mono" style="color:var(--fum-txt)">Setlist da Melodia</div>
+  <h2>O que os clientes colocariam na lista</h2>
+  <p>Cada linha saiu de uma avaliação real no Google. Nada de promessa nossa: é o que quem contratou a banda escreveu depois da festa.</p>
+ </div>
+ <div class="folha"><ol>
+  <li><div><b>Músicos de alto nível</b><small>“Sem dúvida a melhor banda, músicos de alto nível” · Emanuela</small></div></li>
+  <li><div><b>Repertório sensacional</b><small>“…e repertório sensacional. Só recebi elogios dos meus convidados” · Emanuela</small></div></li>
+  <li><div><b>Compromisso e seriedade</b><small>“Parabéns pelo compromisso e seriedade! Profissionalismo, competência…” · Joelma</small></div></li>
+  <li><div><b>Muito emocionante</b><small>“Uma banda simplesmente linda! Muito profissional, muito emocionante!!!” · Bruna</small></div></li>
+  <li><div><b>Canta muuuuuito</b><small>Palavras da Cileide, sem tirar nenhum “u”.</small></div></li>
+  <li><div><b>Melhor do que esperávamos</b><small>“Muito melhor do que esperávamos para o dia do nosso casamento” · avaliação no Google</small></div></li>
+ </ol></div>
+</div></section>
+
+<section class="formacoes" id="formacoes"><div class="wrap">
+ <div class="mono" style="color:var(--fumaca);margin-bottom:10px">No palco e fora dele</div>
+ <h2>Do palco completo ao voz e violão</h2>
+ <p class="lead">Banda completa para a pista ou formação acústica para um momento mais intimista: conte como imagina a sua festa e a Melodia sugere o formato.</p>
+ <div class="grade">
+  <figure class="g1"><img src="img/foto2.jpg" alt="Voz e violão da Banda Melodia em evento ao ar livre" loading="lazy" width="675" height="1200"><figcaption><b>Voz e violão</b>Formação acústica em evento à noite</figcaption></figure>
+  <figure class="g3"><img src="img/foto3.jpg" alt="Noiva ao lado do cantor da Banda Melodia" loading="lazy" width="675" height="790"><figcaption><b>Depois do sim</b>Noiva deixando o recado para a banda</figcaption></figure>
+  <figure class="g2" style="background:linear-gradient(135deg,#1d3d55,#0D1B2A);display:grid;place-items:center;padding:26px"><div style="text-align:center"><div class="mono" style="color:var(--fita)">Banda completa</div><p style="font-family:'Big Shoulders Display',sans-serif;font-size:34px;line-height:1;text-transform:uppercase;margin:10px 0 0">“Com certeza a melhor para animar uma festa!!!”</p></div></figure>
+ </div>
+</div></section>
+
+<section class="vozes" id="vozes"><div class="wrap">
+ <div class="topo">
+  <div><div class="mono" style="color:var(--fum-txt)">Quem já dançou com a Melodia</div><h2>4,9 de 5 no Google</h2></div>
+  <p>19 avaliações, quase todas com nota máxima.</p>
+ </div>
+ <div class="cards">
+  <div class="card grande"><p>“Melhor banda que eu já vi tocar!! Muito melhor do que esperávamos para o dia do nosso casamento… Todos do casamento elogiaram demais!! Com certeza a melhor para animar uma festa!!!”</p><div class="quem">Nossa Vida em Vídeo · casamento</div></div>
+  <div class="card"><p>“Sem dúvida a melhor banda, músicos de alto nível e repertório sensacional. Só recebi elogios dos meus convidados. Vocês abrilhantaram o nosso grande dia!”</p><div class="quem">Emanuela</div></div>
+  <div class="card"><p>“Parabéns pelo compromisso e seriedade! Profissionalismo, competência… vocês são muito show! Obrigada por tudo!”</p><div class="quem">Joelma</div></div>
+  <div class="card"><p>“Uma banda simplesmente linda! ❤ Muito profissional, muito emocionante!!!”</p><div class="quem">Bruna</div></div>
+  <div class="card"><p>“Uma banda melhor que essa não há ❤️ Excelentes profissionais!”</p><div class="quem">Luiz</div></div>
+ </div>
+ <div class="curtos"><span>“Perfeita. Super indico” · Asenir</span><span>“Recomendo! Banda Top!!” · Fernanda</span><span>“Show à parte!! Formidável!!” · Adonias</span><span>“Canta muuuuuito!!!!” · Cileide</span></div>
+</div></section>
+
+<section class="planejar" id="planejar"><div class="wrap">
+ <div class="cab-sec">
+  <div class="mono">Seu pedido em 1 minuto</div>
+  <h2>Monte o roteiro da sua festa</h2>
+  <p>Responda 6 perguntas rápidas. O pedido chega organizado no WhatsApp da Banda Melodia, com data, local e formato.</p>
+ </div>
+ <div id="planner"></div>
+</div></section>
+
+<section class="contato" id="contato"><div class="wrap">
+ <div>
+  <h2>Sua festa tem trilha?</h2>
+  <p>A banda vai até o seu evento. Mande a data e o local da festa e receba a disponibilidade direto no WhatsApp.</p>
+  <a class="btn btn-wa" href="https://wa.me/5585999333349?text=Ol%C3%A1%2C%20Banda%20Melodia!%20Vi%20o%20site%20e%20quero%20saber%20a%20disponibilidade%20para%20a%20minha%20festa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chamar no WhatsApp</a>
+ </div>
+ <div class="dados">
+  <div><b>WhatsApp</b>(85) 99933-3349</div>
+  <div><b>Instagram</b><a href="https://www.instagram.com/bandamelodia/" target="_blank" rel="noopener">@bandamelodia</a></div>
+  <div><b>Base</b>Quintino Cunha, Fortaleza – CE</div>
+ </div>
+</div></section>
+
+<footer class="rod">
+ Banda Melodia · Fortaleza – CE
+ <div class="demo">Prévia demonstrativa criada por Feito por Camila. Fotos e avaliações públicas do Google, usadas apenas para esta proposta.</div>
+ <div class="assin">Site criado por <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">Feito por Camila</a> · conheça meu trabalho: <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">mktcamila.github.io/feito-por-camila</a></div>
+</footer>
+
+<a class="flutua" href="https://wa.me/5585999333349?text=Ol%C3%A1%2C%20Banda%20Melodia!%20Vi%20o%20site%20e%20quero%20saber%20a%20disponibilidade%20para%20a%20minha%20festa." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script src="../assets/planner.js"></script>
+<script>Planner.mount('#planner',{empresa:'Banda Melodia',whatsapp:'5585999333349',saudacao:'Olá, Banda Melodia!',intro:'Montei o pedido da minha festa pelo site:',cta:'Enviar para a Banda Melodia',tituloResultado:'Sua festa já tem trilha sonora',fecho:'Vocês têm essa data livre? Podem me passar as opções de formação?',
+theme:{accent:'#E9C46A',ink:'#14202E',bg:'#F4ECDF',card:'#FFFDF8',line:'#E0D3BD',muted:'#5B6573',onAccent:'#0D1B2A',fontH:"'Big Shoulders Display',Impact,sans-serif"},
+marcos:[{m:8,t:'Reservar a data com a banda'},{m:4,t:'Conversar sobre o clima da festa e as músicas preferidas'},{m:2,t:'Fechar formato, horários e roteiro com o cerimonial'},{m:1,t:'Confirmar local, acesso e horário de montagem'}],
+recomendar:function(r,m){var t='',tipo=r.tipo||'',clima=r.clima||'';
+if(tipo.indexOf('Casamento')>-1)t='Casamento pede trilha para mais de um momento: conte à banda como imagina a noite, das canções mais calmas às mais elétricas.';
+else t='Conte quem é a pessoa homenageada e o perfil dos convidados: a banda ajusta o repertório para animar todo mundo.';
+if(clima.indexOf('pista')>-1)t+=' Para pista cheia, a banda completa costuma ser o caminho.';
+else if(clima.indexOf('Clima mais tranquilo')>-1)t+=' Para um clima mais intimista, pergunte pela formação voz e violão.';
+if(m===null)t+=' Ainda sem data? Pergunte as datas livres.';
+else if(m>=0&&m<3)t+=' Data próxima: vale chamar hoje para garantir a agenda.';
+return t;},
+steps:[{id:'tipo',q:'O que vamos comemorar?',type:'choice',options:['Casamento','Aniversário','Outra festa'],resumo:'Evento'},
+{id:'data',q:'Qual é a data da festa?',type:'date',noDate:'Ainda sem data',resumo:'Data'},
+{id:'local',q:'Onde vai ser a festa?',hint:'A banda vai até o seu evento.',type:'choice',options:['Em Fortaleza','Região metropolitana','Praia ou interior do Ceará','Ainda não sei'],resumo:'Local'},
+{id:'conv',q:'Quantos convidados, mais ou menos?',type:'choice',options:['Até 80','80 a 150','150 a 250','Mais de 250'],resumo:'Convidados'},
+{id:'clima',q:'Que clima você quer na festa?',type:'choice',options:['Das calmas às elétricas: um pouco de tudo','Pista cheia a noite toda','Clima mais tranquilo e intimista'],resumo:'Clima'},
+{id:'form',q:'Qual formação você imagina?',type:'choice',options:['Banda completa','Voz e violão','Quero uma sugestão da banda'],resumo:'Formação'}]});</script>
+<script src="../assets/rastreio.js" defer></script>
+</body>
+</html>

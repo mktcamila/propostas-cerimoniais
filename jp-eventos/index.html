@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>JP Eventos · DJ, som e iluminação para festas em Fortaleza</title>
+<meta name="description" content="JP Eventos Fortaleza: DJ Jean Mix, som e iluminação para 15 anos, aniversários e festas em Fortaleza e região metropolitana. Nota 5,0 em 313 avaliações no Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#170C2E;--noite2:#22123F;--roxo:#3A1F6B;--lima:#C8FF3D;--rosa:#FF3EA5;--ciano:#3DE0FF;--texto:#EFE9FA;--cinza:#B5A9CF}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--texto);background:var(--noite)}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;font-weight:900;line-height:1.02;margin:0;letter-spacing:-.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.eti{font-family:Unbounded,sans-serif;font-weight:500;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--lima)}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:16px;padding:15px 24px;border-radius:60px;border:2px solid transparent}
+.btn-l{background:var(--lima);color:var(--noite)}
+.btn-o{border-color:var(--texto);color:var(--texto)}
+/* topo */
+.cab{position:sticky;top:0;z-index:20;background:rgba(23,12,46,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--roxo)}
+.cab .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:10px}
+.marca{text-decoration:none;display:flex;align-items:center;gap:9px;font-family:Unbounded,sans-serif;font-weight:900;font-size:18px}
+.marca i{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--rosa);color:#fff;font-style:normal;font-size:13px}
+.cab nav{display:none;gap:22px;font-weight:600;font-size:15px}.cab nav a{text-decoration:none}
+.cab .btn{padding:9px 16px;font-size:14px}
+/* abertura */
+.abre{padding:46px 0 40px;position:relative;overflow:hidden}
+.abre h1{font-size:clamp(40px,10.5vw,108px);text-transform:uppercase}
+.abre h1 span{color:var(--lima)}
+.abre h1 em{font-style:normal;color:var(--rosa)}
+.abre .sub{max-width:580px;font-size:clamp(17px,2vw,20px);color:var(--cinza);margin:20px 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:10px}
+.eq{display:flex;align-items:flex-end;gap:5px;height:90px;margin:34px 0 0}
+.eq i{flex:1;max-width:22px;border-radius:4px 4px 0 0;background:linear-gradient(0deg,var(--rosa),var(--lima));animation:pula 1.1s ease-in-out infinite alternate;transform-origin:bottom}
+@keyframes pula{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.eq i,.letreiro div{animation:none!important}}
+.placar{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.placar div{background:var(--noite2);border:1px solid var(--roxo);border-radius:14px;padding:14px 12px}
+.placar b{display:block;font-family:Unbounded,sans-serif;font-weight:900;font-size:clamp(24px,5vw,40px);color:var(--lima);line-height:1}
+.placar span{font-size:13.5px;color:var(--cinza)}
+/* letreiro */
+.letreiro{background:var(--lima);color:var(--noite);overflow:hidden;white-space:nowrap;padding:14px 0;transform:rotate(-1.2deg);margin:10px -10px}
+.letreiro div{display:inline-block;font-family:Unbounded,sans-serif;font-weight:700;font-size:18px;animation:rola 40s linear infinite}
+.letreiro span{margin:0 22px}
+@keyframes rola{to{transform:translateX(-50%)}}
+/* setlist */
+.set{padding:76px 0}
+.set .wrap{display:grid;gap:34px}
+.set h2{font-size:clamp(32px,6vw,58px);margin:12px 0 14px}
+.set p.intro{color:var(--cinza);margin:0}
+.faixas{list-style:none;margin:0;padding:0;counter-reset:t}
+.faixas li{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:15px 4px;border-bottom:1px dashed var(--roxo);counter-increment:t}
+.faixas li:before{content:counter(t,decimal-leading-zero);font-family:Unbounded,sans-serif;font-size:13px;color:var(--rosa)}
+.faixas b{font-family:Unbounded,sans-serif;font-weight:700;font-size:clamp(17px,2.4vw,22px)}
+.faixas small{display:block;font-size:14px;color:var(--cinza);font-weight:400;font-family:Manrope,sans-serif}
+.faixas em{font-style:normal;font-family:Unbounded,sans-serif;font-size:13px;color:var(--lima);white-space:nowrap}
+/* ingressos */
+.festas{background:var(--noite2);padding:76px 0;border-top:1px solid var(--roxo)}
+.festas h2{font-size:clamp(32px,6vw,58px);margin:12px 0 30px}
+.ingressos{display:grid;gap:16px}
+.ing{display:grid;grid-template-columns:1fr 70px;background:var(--texto);color:var(--noite);border-radius:14px;overflow:hidden;position:relative}
+.ing .c{padding:22px 20px}
+.ing h3{font-size:24px;margin-bottom:8px}
+.ing p{margin:0;font-size:15.5px;color:#3D3357}
+.ing .canhoto{background:var(--rosa);color:#fff;display:flex;align-items:center;justify-content:center;border-left:2px dashed var(--noite)}
+.ing .canhoto span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:Unbounded,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.ing:nth-child(2) .canhoto{background:var(--roxo)}
+.ing:nth-child(3) .canhoto{background:#1E7A8C}
+/* fotos */
+.pista{padding:76px 0}
+.pista h2{font-size:clamp(32px,6vw,58px);margin:12px 0 10px}
+.pista p.intro{color:var(--cinza);margin:0 0 28px;max-width:600px}
+.mural{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mural img{width:100%;height:clamp(220px,62vw,420px);object-fit:cover;border-radius:12px}
+.mural .lg{grid-column:span 2}
+.mural .lg img{height:clamp(190px,45vw,340px)}
+/* depoimentos */
+.vozes{background:var(--roxo);padding:76px 0}
+.vozes h2{font-size:clamp(32px,6vw,58px);margin:12px 0 30px}
+.balao{display:grid;gap:14px}
+.balao div{background:var(--noite);border-radius:20px 20px 20px 4px;padding:22px 20px}
+.balao p{margin:0 0 10px;font-size:17px}
+.balao b{color:var(--lima);font-size:14.5px}
+.balao small{color:var(--cinza)}
+/* planejar */
+.plan{padding:76px 0}
+.plan h2{font-size:clamp(32px,6vw,58px);margin:12px 0 10px}
+.plan p.intro{color:var(--cinza);margin:0 0 28px;max-width:620px}
+/* fim */
+.fim{background:var(--lima);color:var(--noite);padding:60px 0;text-align:center}
+.fim h2{font-size:clamp(30px,6vw,56px);margin:0 0 14px}
+.fim p{margin:0 auto 22px;max-width:560px;font-weight:600}
+.fim .btn{background:var(--noite);color:var(--lima)}
+.rod{padding:30px 0 92px;text-align:center;color:var(--cinza);font-size:14.5px}
+.rod .demo{font-size:13px;margin-top:8px}
+.rod .assin{margin-top:12px;color:var(--texto);font-weight:800}
+.flutua{position:fixed;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:30}
+.flutua svg{width:28px;height:28px;fill:#fff}
+@media (max-width:559px){.placar span{font-size:12.5px}.faixas li{grid-template-columns:30px 1fr auto;gap:8px}.eq{height:60px}}
+@media (min-width:820px){
+ .cab nav{display:flex}
+ .set .wrap{grid-template-columns:.9fr 1.1fr;align-items:start}
+ .ingressos{grid-template-columns:repeat(3,1fr)}
+ .mural{grid-template-columns:1fr 1fr 2fr}
+ .mural .lg{grid-column:auto}
+ .mural .lg img,.mural img{height:400px}
+ .balao{grid-template-columns:repeat(3,1fr)}
+ .flutua{width:60px;height:60px}
+}
+</style>
+</head>
+<body>
+<header class="cab"><div class="wrap">
+ <a class="marca" href="#topo"><i>JP</i>Eventos</a>
+ <nav><a href="#setlist">Por que a JP</a><a href="#festas">Festas</a><a href="#pista">Fotos</a><a href="#planejar">Orçamento</a></nav>
+ <a class="btn btn-l" href="https://wa.me/5585987083412?text=Ol%C3%A1%2C%20JP%20Eventos%21%20Vi%20o%20site%20e%20quero%20saber%20se%20voc%C3%AAs%20t%C3%AAm%20minha%20data%20livre." target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<main id="topo">
+<section class="abre">
+ <div class="wrap">
+  <span class="eti">DJ · som · iluminação · Fortaleza e região metropolitana</span>
+  <h1 style="margin-top:16px">A pista <span>cheia</span> do começo ao <em>fim</em></h1>
+  <p class="sub">DJ Jean Mix e a estrutura de som e luz da JP Eventos para 15 anos, aniversários e festas. Nas palavras de uma cliente: “colocou todo mundo pra dançar!!”</p>
+  <div class="acoes">
+   <a class="btn btn-l" href="#planejar">Montar minha festa</a>
+   <a class="btn btn-o" href="https://wa.me/5585987083412?text=Ol%C3%A1%2C%20Jean%21%20Quero%20um%20or%C3%A7amento%20de%20DJ%20e%20ilumina%C3%A7%C3%A3o." target="_blank" rel="noopener">Pedir orçamento</a>
+  </div>
+  <div class="eq" aria-hidden="true"></div>
+  <div class="placar">
+   <div><b>5,0</b><span>nota no Google</span></div>
+   <div><b>313</b><span>avaliações</span></div>
+   <div><b>50</b><span>citam a iluminação</span></div>
+  </div>
+ </div>
+</section>
+
+<div class="letreiro" aria-hidden="true"><div><span>“O Dj só tocou pedrada”</span>★<span>“Iluminação top”</span>★<span>“DJ mais animado de Fortaleza”</span>★<span>“Só musica boa”</span>★<span>“Equipamentos de qualidade”</span>★<span>“O Dj só tocou pedrada”</span>★<span>“Iluminação top”</span>★<span>“DJ mais animado de Fortaleza”</span>★<span>“Só musica boa”</span>★<span>“Equipamentos de qualidade”</span>★</div></div>
+
+<section class="set" id="setlist">
+ <div class="wrap">
+  <div>
+   <span class="eti">O setlist das avaliações</span>
+   <h2>O que mais toca nos elogios</h2>
+   <p class="intro">O Google agrupa os temas que os clientes mais citam. Na JP Eventos, a luz lidera com folga, seguida pelo som e pela animação na pista.</p>
+  </div>
+  <ol class="faixas">
+   <li><span><b>Iluminação</b><small>“Estrutura de luz massa. Animou muito a festa!”</small></span><em>50 avaliações</em></li>
+   <li><span><b>Som</b><small>“Equipamentos top de mta qualidade”</small></span><em>13</em></li>
+   <li><span><b>Show</b><small>“Dj se garante fera”</small></span><em>8</em></li>
+   <li><span><b>Profissional</b><small>“Pontualidade e compromisso!”</small></span><em>8</em></li>
+   <li><span><b>Animado</b><small>“Ótimo dj, muito animado!!”</small></span><em>4</em></li>
+   <li><span><b>Estrutura</b><small>“Estrutura top, muita animação pro seu evento”</small></span><em>3</em></li>
+  </ol>
+ </div>
+</section>
+
+<section class="festas" id="festas">
+ <div class="wrap">
+  <span class="eti">Festas que já passaram por aqui</span>
+  <h2>Qual é a sua festa?</h2>
+  <div class="ingressos">
+   <div class="ing"><div class="c"><h3>15 anos</h3><p>“A festa de 15 anos da Alice foi incrível! Muito organizados, solícitos… amamos!” Yasmim</p></div><div class="canhoto"><span>Debutante</span></div></div>
+   <div class="ing"><div class="c"><h3>Aniversários</h3><p>“O aniversário de 14 anos da minha filha foi fantástico.” Karina</p></div><div class="canhoto"><span>Parabéns</span></div></div>
+   <div class="ing"><div class="c"><h3>Festas e eventos</h3><p>“Tudo pontual, equipamentos de qualidade… Foi sucesso no nosso evento.” Fabyola</p></div><div class="canhoto"><span>Pista aberta</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="pista" id="pista">
+ <div class="wrap">
+  <span class="eti">Bastidores</span>
+  <h2>Montado, ligado, pista cheia</h2>
+  <p class="intro">Cabine do DJ, caixas de som e efeitos de luz levados até o local da sua festa.</p>
+  <div class="mural">
+   <img src="img/foto1.jpg" alt="Pista de dança iluminada em roxo, vista da mesa do DJ" loading="lazy">
+   <img src="img/foto2.jpg" alt="DJ na cabine com luz roxa e caixas de som" loading="lazy">
+   <div class="lg"><img src="img/foto3.jpg" alt="Mesa de DJ com efeitos de luz em ambiente escuro" loading="lazy"></div>
+  </div>
+ </div>
+</section>
+
+<section class="vozes">
+ <div class="wrap">
+  <span class="eti">Quem já dançou</span>
+  <h2>313 avaliações, nota 5,0</h2>
+  <div class="balao">
+   <div><p>“Foi maravilhosoo, equipe muito atenciosa, solícita e pontual. A festa ficou muito animada, colocou todo mundo pra dançar!!”</p><b>Camila</b> <small>· festa animada</small></div>
+   <div><p>“Fez toda diferença ter um DJ na festa. Dj Jean bem atencioso, responde rápido e foi super pontual. Iluminação top.”</p><b>Ana</b> <small>· festa</small></div>
+   <div><p>“Gostaria de agradecer a JP eventos pela alegria que proporcionou ao aniversário de minha filha. Pelo compromisso, dedicação e presteza.”</p><b>Ana Cleia</b> <small>· aniversário</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="plan" id="planejar">
+ <div class="wrap">
+  <span class="eti">Orçamento em 5 toques</span>
+  <h2>Monte sua festa</h2>
+  <p class="intro">Tipo de festa, data, bairro e o que você precisa. O pedido chega organizado no WhatsApp da JP Eventos.</p>
+  <div id="planner"></div>
+ </div>
+</section>
+
+<section class="fim">
+ <div class="wrap">
+  <h2>Sua data ainda está livre?</h2>
+  <p>Mande a data e o bairro da festa e confirme a disponibilidade com a JP Eventos.</p>
+  <a class="btn" href="https://wa.me/5585987083412?text=Ol%C3%A1%2C%20JP%20Eventos%21%20Minha%20festa%20%C3%A9%20no%20dia%20___%20no%20bairro%20___.%20Voc%C3%AAs%20t%C3%AAm%20essa%20data%3F" target="_blank" rel="noopener">Consultar minha data</a>
+ </div>
+</section>
+</main>
+
+<footer class="rod"><div class="wrap">
+ <div>JP Eventos Fortaleza · DJ, som e iluminação · (85) 98708-3412</div>
+ <div class="demo">Prévia demonstrativa criada por Feito por Camila. Fotos e avaliações públicas do Google, usadas apenas para esta proposta.</div>
+ <div class="assin">Site criado por <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">Feito por Camila</a> · conheça meu trabalho: <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">mktcamila.github.io/feito-por-camila</a></div>
+</div></footer>
+
+<a class="flutua" href="https://wa.me/5585987083412?text=Ol%C3%A1%2C%20JP%20Eventos%21%20Vi%20o%20site%20e%20quero%20um%20or%C3%A7amento%20para%20minha%20festa." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>(function(){var eq=document.querySelector('.eq'),h='';for(var i=0;i<28;i++){h+='<i style="height:'+(30+Math.round(Math.abs(Math.sin(i*1.7))*70))+'%;animation-delay:-'+((i*0.37)%1.1).toFixed(2)+'s"></i>';}eq.innerHTML=h;})();</script>
+<script src="../assets/planner.js"></script>
+<script>Planner.mount('#planner',{empresa:'JP Eventos',whatsapp:'5585987083412',saudacao:'Olá, JP Eventos!',intro:'Montei minha festa pelo site:',cta:'Enviar para a JP Eventos',tituloResultado:'Sua festa já tem trilha',fecho:'Vocês têm essa data livre? Podem me passar o orçamento?',
+theme:{accent:'#3A1F6B',ink:'#170C2E',bg:'#F3EEFB',card:'#fff',line:'#DCD1EE',muted:'#5B4F73',onAccent:'#fff',fontH:'Unbounded,system-ui,sans-serif'},
+marcos:[{m:4,t:'Garantir a data com o DJ'},{m:2,t:'Definir som e iluminação para o tamanho do local'},{m:1,t:'Mandar as músicas que não podem faltar'},{m:0,t:'Montagem no local e pista aberta'}],
+recomendar:function(r,m){var t='',e=r.tipo||'';
+if(e.indexOf('15 anos')>-1)t='Para 15 anos, separe as músicas dos momentos especiais (entrada, valsa) e mande junto com o pedido.';
+else if(e.indexOf('Aniversário')>-1)t='Conte a idade de quem faz aniversário e o estilo de música que a turma curte.';
+else t='Conte o tipo de público e o horário da festa: ajuda a montar o repertório e a estrutura.';
+if(m===null)t+=' Ainda sem data? Pergunte as datas livres.';
+else if(m>=0&&m<2)t+=' Data próxima: vale chamar hoje para confirmar a agenda.';
+return t;},
+steps:[{id:'tipo',q:'Qual é a festa?',type:'choice',options:['15 anos','Aniversário','Aniversário infantil','Outro evento'],resumo:'Festa'},
+{id:'data',q:'Qual é a data?',type:'date',noDate:'Ainda sem data',resumo:'Data'},
+{id:'local',q:'Onde vai ser?',type:'choice',options:['Fortaleza','Região metropolitana','Ainda não sei'],resumo:'Local'},
+{id:'conv',q:'Quantos convidados, mais ou menos?',type:'choice',options:['Até 50','50 a 100','100 a 200','Mais de 200'],resumo:'Convidados'},
+{id:'serv',q:'O que você precisa?',hint:'Pode marcar mais de um.',type:'multi',options:['DJ','Som','Iluminação','Ainda não sei'],resumo:'Preciso de'}]});</script>
+<script src="../assets/rastreio.js" defer></script>
+</body>
+</html>

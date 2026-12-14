@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>DJ Gillyard Costta · Som e Iluminação · Fortaleza</title>
+<meta name="description" content="DJ Gillyard Costta: DJ, som e iluminação para casamentos, aniversários, 15 anos e formaturas em Fortaleza. Nota 5,0 no Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chivo:wght@400;600;800&family=Chivo+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#07090A;--bk2:#0F1412;--line:#1F2A25;--gold:#E2B04A;--gold2:#F3D38A;--green:#25D98A;--txt:#ECEFEA;--mut:#A3ADA7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bk);color:var(--txt);font-family:Chivo,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.mono{font-family:'Chivo Mono',monospace;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+/* menu */
+.top{position:fixed;inset:0 0 auto;z-index:20;background:rgba(7,9,10,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:14px}
+.logo{font-family:Anton,sans-serif;font-size:22px;letter-spacing:.04em;color:var(--gold);text-decoration:none;white-space:nowrap}
+.logo small{font-family:'Chivo Mono',monospace;font-size:11px;color:var(--mut);letter-spacing:.12em;margin-left:6px}
+.nav{display:flex;gap:22px;align-items:center}
+.nav a{text-decoration:none;color:var(--txt);font-size:14px;font-weight:600}
+.nav .cta{background:var(--gold);color:#16110A;padding:9px 16px;border-radius:4px}
+@media(max-width:760px){.nav a:not(.cta){display:none}.logo small{display:none}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;padding-top:60px}
+.hero .txt{padding:9vh 22px 8vh max(22px,calc((100vw - 1180px)/2 + 22px));display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.eye{color:var(--green);display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.eye i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(58px,9vw,132px);line-height:.92;letter-spacing:.01em;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--gold);display:block}
+.lead{max-width:470px;color:#CBD3CE;margin:26px 0 30px;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:15px;padding:15px 24px;border-radius:4px;border:2px solid var(--gold)}
+.btn.g{background:var(--gold);color:#16110A}
+.btn.o{color:var(--gold2);background:transparent}
+.btn svg{width:19px;height:19px;fill:currentColor}
+.hero .ph{position:relative;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bk) 0,rgba(7,9,10,0) 30%)}
+.score{position:absolute;right:22px;bottom:26px;z-index:3;background:rgba(7,9,10,.86);border:1px solid var(--line);padding:14px 18px;border-radius:6px;display:flex;gap:14px;align-items:center}
+.score b{font-family:Anton,sans-serif;font-size:40px;font-weight:400;color:var(--gold);line-height:1}
+.score span{font-size:13px;color:var(--mut);line-height:1.35}
+.eq{display:flex;gap:4px;align-items:flex-end;height:34px;margin-top:34px}
+.eq i{width:6px;background:var(--green);border-radius:2px;animation:eq 1s ease-in-out infinite alternate}
+.eq i:nth-child(2n){animation-duration:.7s}.eq i:nth-child(3n){animation-duration:1.3s;background:var(--gold)}.eq i:nth-child(5n){animation-duration:.55s}
+@keyframes eq{from{height:12%}to{height:100%}}
+@media(max-width:860px){
+ .hero{grid-template-columns:1fr;min-height:auto}
+ .hero .ph{position:absolute;inset:60px 0 0;z-index:0}
+ .hero .ph:after{background:linear-gradient(180deg,rgba(7,9,10,.15) 0,rgba(7,9,10,.7) 38%,rgba(7,9,10,.92) 60%,var(--bk) 85%)}
+ .hero .txt{padding:34vh 22px 34px}
+ .hero h1{font-size:clamp(50px,15vw,64px)}
+ .lead{margin:18px 0 22px;font-size:17px}
+ .score{position:relative;right:auto;bottom:auto;margin:0 22px 10px;z-index:3;justify-content:flex-start}
+ .eq{display:none}
+}
+@media (prefers-reduced-motion:reduce){.eq i,.eye i,.marq div{animation:none}}
+/* marquee */
+.marq{border-block:1px solid var(--line);background:var(--bk2);overflow:hidden;padding:16px 0}
+.marq div{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:mq 32s linear infinite}
+.marq span{font-family:Anton,sans-serif;font-size:26px;text-transform:uppercase;color:var(--txt)}
+.marq span b{font-family:'Chivo Mono',monospace;font-weight:400;font-size:13px;color:var(--green);margin-left:8px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:92px 0}
+section[id]{scroll-margin-top:60px}
+h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,6vw,72px);line-height:.98;margin-bottom:18px}
+h2 em{font-style:normal;color:var(--gold)}
+.sub{color:var(--mut);max-width:620px;margin-bottom:44px}
+/* tracklist */
+.tl{border-top:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:70px 190px 1fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+.tr .n{font-family:Anton,sans-serif;font-size:34px;color:#3A4741;line-height:1}
+.tr:hover .n{color:var(--green)}
+.tr .tag{font-family:'Chivo Mono',monospace;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--gold2)}
+.tr .tag small{display:block;color:var(--mut);margin-top:4px}
+.tr p{font-size:18px;color:#DDE3DF}
+@media(max-width:700px){.tr{grid-template-columns:44px 1fr;gap:6px 14px}.tr p{grid-column:2}.tr .n{font-size:26px}}
+/* palco */
+.palco{background:var(--bk2);border-block:1px solid var(--line)}
+.pg{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.pg figure{border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.pg figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pg figcaption{font-size:13px;color:var(--mut);padding:10px 14px;font-family:'Chivo Mono',monospace}
+.kit{list-style:none;display:grid;gap:14px;margin-top:10px}
+.kit li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px;border:1px solid var(--line);border-radius:6px;background:var(--bk)}
+.kit svg{width:44px;height:44px;stroke:var(--green);fill:none;stroke-width:1.6}
+.kit b{display:block;font-size:17px}
+.kit span{color:var(--mut);font-size:15px}
+@media(max-width:860px){.pg{grid-template-columns:1fr;gap:30px}}
+/* eventos */
+.ev{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.ev div{border:1px solid var(--line);border-radius:6px;padding:22px 18px 20px;background:linear-gradient(160deg,#101714,#07090A)}
+.ev b{font-family:Anton,sans-serif;font-weight:400;font-size:26px;text-transform:uppercase;display:block;line-height:1.05;margin-bottom:8px}
+.ev span{color:var(--mut);font-size:14.5px}
+@media(max-width:960px){.ev{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.ev{grid-template-columns:1fr}}
+/* destaque */
+.big{padding:80px 0;text-align:center}
+.big q{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(30px,4.6vw,56px);line-height:1.08;display:block;max-width:980px;margin:0 auto;quotes:none}
+.big q span{color:var(--green)}
+.big p{margin-top:18px;color:var(--mut)}
+/* planner */
+.plan{background:#0B100E;border-top:1px solid var(--line)}
+.plan .head{max-width:720px;margin:0 auto 36px;text-align:center}
+.plan .sub{margin:0 auto}
+/* youtube */
+.yt{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:6px;padding:30px;background:var(--bk2)}
+.yt h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:32px;line-height:1.05}
+.yt p{color:var(--mut);margin-top:6px}
+footer{border-top:1px solid var(--line);padding:46px 0 110px;color:var(--mut);font-size:14px}
+footer .demo{margin-top:16px;font-size:13px}
+footer .assin{margin-top:10px;font-size:14px;color:var(--txt)}
+footer .assin a{color:var(--gold2)}
+.flutua{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.flutua svg{width:30px;height:30px;fill:#fff}
+@media(max-width:600px){.flutua{width:52px;height:52px}.flutua svg{width:26px;height:26px}section{padding:70px 0}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+ <a class="logo" href="#inicio">DJ GILLYARD<small>COSTTA · SOM E ILUMINAÇÃO</small></a>
+ <nav class="nav">
+  <a href="#setlist">Elogios</a><a href="#palco">Som e luz</a><a href="#eventos">Eventos</a>
+  <a class="cta" href="#planejar">Reservar data</a>
+ </nav>
+</div></header>
+
+<main id="inicio">
+<section class="hero" style="padding-bottom:0">
+ <div class="txt">
+  <div class="eye mono"><i></i>Fortaleza · DJ, som e iluminação</div>
+  <h1>A pista cheia <em>do começo ao fim</em></h1>
+  <p class="lead">Casamentos, aniversários, 15 anos e formaturas com playlist do seu jeito, som e iluminação de pista. Quem contratou resume em uma palavra: animado.</p>
+  <div class="btns">
+   <a class="btn g" href="https://wa.me/5585988234784?text=Ol%C3%A1%2C%20Gillyard%21%20Vi%20seu%20site%20e%20quero%20saber%20sua%20agenda%20para%20a%20minha%20festa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chamar no WhatsApp</a>
+   <a class="btn o" href="#planejar">Montar minha festa</a>
+  </div>
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+ </div>
+ <div class="ph"><img src="img/foto1.jpg" alt="DJ Gillyard na cabine, com painel de LED e iluminação de palco" fetchpriority="high"></div>
+ <div class="score"><b>5,0</b><span>nota no Google<br>191 avaliações</span></div>
+</section>
+
+<div class="marq" aria-label="O que mais aparece nas avaliações do Google"><div>
+ <span>Animado<b>20 avaliações</b></span><span>Profissional<b>8</b></span><span>Energia<b>5</b></span><span>Sucesso<b>4</b></span><span>Playlist<b>3</b></span><span>Formatura<b>2</b></span><span>Carisma<b>2</b></span>
+ <span aria-hidden="true">Animado<b>20 avaliações</b></span><span aria-hidden="true">Profissional<b>8</b></span><span aria-hidden="true">Energia<b>5</b></span><span aria-hidden="true">Sucesso<b>4</b></span><span aria-hidden="true">Playlist<b>3</b></span><span aria-hidden="true">Formatura<b>2</b></span><span aria-hidden="true">Carisma<b>2</b></span>
+</div></div>
+
+<section id="setlist"><div class="wrap">
+ <p class="mono" style="color:var(--green);margin-bottom:12px">Lado A · avaliações reais do Google</p>
+ <h2>O setlist <em>dos elogios</em></h2>
+ <p class="sub">Cada faixa é uma festa diferente. O que se repete é a pista animada e o DJ que entende o que o cliente quer ouvir.</p>
+ <div class="tl">
+  <div class="tr"><span class="n">01</span><div class="tag">Casamento<small>Gizele</small></div><p>“Um profissional maravilhoso, comprometido com horário, super animado… não tenho dúvidas que foi uma das maiores atrações do meu casamento.”</p></div>
+  <div class="tr"><span class="n">02</span><div class="tag">Playlist do cliente<small>Andressa</small></div><p>“O DJ Gillyard conseguiu entender minha playlist e executar perfeitamente, mixando e tornando ela super animada na festa.”</p></div>
+  <div class="tr"><span class="n">03</span><div class="tag">Festa anos 80<small>Antonio</small></div><p>“Que festa, meus amigos! Anos 80 ele sabe surpreender… Melhores músicas da época e fez todo mundo dançar.”</p></div>
+  <div class="tr"><span class="n">04</span><div class="tag">O clima do evento<small>Keyla</small></div><p>“Comprometido, pontual e extremamente talentoso. Ele consegue entender exatamente o que o cliente deseja… tem uma sensibilidade incrível pra captar o clima do evento.”</p></div>
+  <div class="tr"><span class="n">05</span><div class="tag">15 anos e festa pequena<small>Geraldo</small></div><p>“Atendeu muito bem nossas necessidades para uma festa pequena… já tinha contratado ele outras vezes pra uma festa grande de 15 anos.”</p></div>
+  <div class="tr"><span class="n">06</span><div class="tag">Formaturas<small>Danilo</small></div><p>“Tocou na minha festa… fui acompanhando em outras festas de formatura e é impressionante como ele sempre representa.”</p></div>
+ </div>
+</div></section>
+
+<section class="palco" id="palco"><div class="wrap pg">
+ <figure><img src="img/foto2.jpg" alt="Palco com DJ, violino e guitarra, telões e feixes de luz" loading="lazy"><figcaption>Palco montado com telões, luz de pista e músicos ao vivo</figcaption></figure>
+ <div>
+  <p class="mono" style="color:var(--green);margin-bottom:12px">Lado B · o que vai para a festa</p>
+  <h2>Som, luz <em>e repertório</em></h2>
+  <ul class="kit">
+   <li><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="16"/><circle cx="22" cy="22" r="5"/><path d="M22 6v4M38 22h-4"/></svg><div><b>DJ que lê a pista</b><span>“Captou exatamente o que queríamos na nossa festa”, escreveu o Carlos.</span></div></li>
+   <li><svg viewBox="0 0 44 44"><rect x="10" y="6" width="24" height="32" rx="3"/><circle cx="22" cy="26" r="6"/><circle cx="22" cy="13" r="2.5"/></svg><div><b>Som profissional</b><span>“Leva equipamentos profissionais de ponta”, contou o Luiz.</span></div></li>
+   <li><svg viewBox="0 0 44 44"><path d="M14 6h16l-4 12H18z"/><path d="M18 18l-8 20M26 18l8 20M22 18v20"/></svg><div><b>Iluminação de pista</b><span>“Playlist incrível e iluminação também”, nas palavras do Pietro.</span></div></li>
+   <li><svg viewBox="0 0 44 44"><path d="M8 12h22M8 20h22M8 28h14"/><path d="M34 26v10a3 3 0 1 1-3-3h3"/></svg><div><b>Sua playlist, mixada</b><span>Do baile funk aos anos 80: você manda as músicas, ele monta a noite.</span></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="eventos"><div class="wrap">
+ <h2>Festas que <em>já passaram</em> por aqui</h2>
+ <p class="sub">Tipos de evento citados por quem contratou, nas avaliações do Google.</p>
+ <div class="ev">
+  <div><b>Casamento</b><span>“Uma das maiores atrações do meu casamento.”</span></div>
+  <div><b>Aniversário</b><span>De festa só para amigos a 35 anos “super animada”.</span></div>
+  <div><b>15 anos</b><span>Festa grande de debutante, com cliente que voltou a contratar.</span></div>
+  <div><b>Formatura</b><span>“Impressionante como ele sempre representa.”</span></div>
+  <div><b>Festa temática</b><span>Anos 80, baile funk ou a playlist que você trouxer.</span></div>
+ </div>
+</div></section>
+
+<div class="big"><div class="wrap">
+ <q>“Não poderia existir DJ mais perfeito para meu evento. <span>Contrataria mais um milhão de vezes.</span>”</q>
+ <p>Carlos, avaliação 5 estrelas no Google</p>
+</div></div>
+
+<section class="plan" id="planejar"><div class="wrap">
+ <div class="head">
+  <p class="mono" style="color:var(--green);margin-bottom:12px">Reserva em 1 minuto</p>
+  <h2>Monte sua <em>festa</em></h2>
+  <p class="sub">Responda cinco perguntas rápidas. No fim, a mensagem vai pronta para o WhatsApp do Gillyard, com data, tipo de festa e o som que você quer.</p>
+ </div>
+ <div id="planner"></div>
+</div></section>
+
+<section style="padding-top:0;background:#0B100E"><div class="wrap">
+ <div class="yt">
+  <div><h3>Veja a pista em movimento</h3><p>Vídeos das festas no canal do YouTube do DJ Gillyard Costta.</p></div>
+  <div class="btns">
+   <a class="btn o" href="https://www.youtube.com/@gillyardcosttadj" target="_blank" rel="noopener">Abrir o YouTube</a>
+   <a class="btn g" href="https://wa.me/5585988234784?text=Ol%C3%A1%2C%20Gillyard%21%20Vi%20seu%20site%20e%20quero%20saber%20sua%20agenda%20para%20a%20minha%20festa." target="_blank" rel="noopener">Consultar data</a>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ DJ Gillyard Costta · Som e Iluminação · Fortaleza - CE · WhatsApp (85) 98823-4784
+ <div class="demo">Prévia demonstrativa criada por Feito por Camila. Fotos e avaliações públicas do Google, usadas apenas para esta proposta.</div>
+ <div class="assin">Site criado por <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">Feito por Camila</a> · conheça meu trabalho: <a href="https://mktcamila.github.io/feito-por-camila/" target="_blank" rel="noopener">mktcamila.github.io/feito-por-camila</a></div>
+</div></footer>
+
+<a class="flutua" href="https://wa.me/5585988234784?text=Ol%C3%A1%2C%20Gillyard%21%20Vi%20seu%20site%20e%20quero%20saber%20sua%20agenda%20para%20a%20minha%20festa." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script src="../assets/planner.js"></script>
+<script>Planner.mount('#planner',{empresa:'DJ Gillyard Costta',whatsapp:'5585988234784',saudacao:'Olá, Gillyard!',intro:'Montei minha festa pelo seu site:',cta:'Enviar para o Gillyard',tituloResultado:'Sua festa já tem trilha',fecho:'Você tem essa data livre? Podemos conversar sobre o repertório?',
+theme:{accent:'#E2B04A',ink:'#ECEFEA',bg:'#07090A',card:'#111815',line:'#26332D',muted:'#A3ADA7',onAccent:'#16110A',fontH:'Anton,Impact,sans-serif'},
+marcos:[{m:6,t:'Reservar a data com o DJ'},{m:3,t:'Definir som, iluminação e o estilo da festa'},{m:2,t:'Mandar a playlist e as músicas dos momentos especiais'},{m:1,t:'Confirmar local, horário e montagem'}],
+recomendar:function(r,m){var t='',tipo=r.tipo||'';
+if(tipo.indexOf('Casamento')>-1)t='Para casamento, separe as músicas que não podem faltar e as que marcam momentos da festa: o Gillyard mixa tudo no ritmo da pista.';
+else if(tipo.indexOf('15')>-1)t='Para 15 anos, conte o estilo da aniversariante e dos convidados: a playlist é montada para os dois públicos.';
+else if(tipo.indexOf('Formatura')>-1)t='Para formatura, informe o local e o tamanho da turma: ajuda a dimensionar som e iluminação.';
+else if(tipo.indexOf('temática')>-1)t='Festa temática pede repertório certeiro: diga a época ou o estilo e as músicas favoritas.';
+else t='Conte quem é o aniversariante e o que a turma gosta de ouvir: a playlist é montada do seu jeito.';
+if(m===null)t+=' Ainda sem data? Pergunte as datas livres.';else if(m>=0&&m<2)t+=' Data próxima: vale chamar hoje.';
+return t;},
+steps:[{id:'tipo',q:'Qual é a festa?',type:'choice',options:['Casamento','Aniversário','15 anos','Formatura','Festa temática (anos 80, baile funk…)','Outro evento'],resumo:'Festa'},
+{id:'data',q:'Qual é a data?',type:'date',noDate:'Ainda sem data',resumo:'Data'},
+{id:'local',q:'Onde vai ser?',hint:'O bairro e o endereço você conta na conversa.',type:'choice',options:['Salão de festas ou buffet','Casa, condomínio ou sítio','Espaço de eventos','Ainda não sei'],resumo:'Local'},
+{id:'serv',q:'O que você precisa?',hint:'Pode marcar mais de um.',type:'multi',options:['DJ','Som','Iluminação de pista','Ainda não sei'],resumo:'Serviços'},
+{id:'rep',q:'Qual é a vibe do repertório?',hint:'Pode marcar mais de um.',type:'multi',options:['Um pouco de tudo','Anos 80','Baile funk','Vou mandar minha playlist'],resumo:'Repertório'}]});</script>
+<script src="../assets/rastreio.js" defer></script>
+</body>
+</html>
